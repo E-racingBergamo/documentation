@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="../../assets/images/simbolo_blu.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -51,7 +51,7 @@
     
       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.0/dist/katex.min.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -1745,7 +1745,7 @@
   <a href="#ecu-0x100-200-hz" class="md-nav__link">
     <span class="md-ellipsis">
       
-        ECU – 0x100 – 200 Hz
+        ECU - 0x100 - 200 Hz
       
     </span>
   </a>
@@ -1767,7 +1767,7 @@
   <a href="#inverter-sinistro-0x101-200-hz" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Inverter sinistro – 0x101 – 200 Hz
+        Inverter sinistro - 0x101 - 200 Hz
       
     </span>
   </a>
@@ -1778,7 +1778,7 @@
   <a href="#inverter-destro-0x102-200-hz" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Inverter destro – 0x102 – 200 Hz
+        Inverter destro - 0x102 - 200 Hz
       
     </span>
   </a>
@@ -1789,7 +1789,7 @@
   <a href="#emma-veloce-0x103-200-hz" class="md-nav__link">
     <span class="md-ellipsis">
       
-        EMMA veloce – 0x103 – 200 Hz
+        EMMA veloce - 0x103 - 200 Hz
       
     </span>
   </a>
@@ -1800,7 +1800,7 @@
   <a href="#emma-lenta-1-0x110-5-hz" class="md-nav__link">
     <span class="md-ellipsis">
       
-        EMMA lenta 1 – 0x110 – 5 Hz
+        EMMA lenta 1 - 0x110 - 5 Hz
       
     </span>
   </a>
@@ -1811,7 +1811,18 @@
   <a href="#emma-lenta-2-0x111-5-hz" class="md-nav__link">
     <span class="md-ellipsis">
       
-        EMMA lenta 2 – 0x111 – 5 Hz
+        EMMA lenta 2 - 0x111 - 5 Hz
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scale-dei-segnali" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scale dei segnali
       
     </span>
   </a>
@@ -2084,6 +2095,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#scelta-del-canale" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scelta del canale
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -2339,11 +2361,122 @@
   
 </li>
         
-          <li class="md-nav__item">
-  <a href="#modi-di-emergenza" class="md-nav__link">
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#protocollo-radio" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Modi di emergenza
+        Protocollo radio
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Protocollo radio">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#architettura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Architettura
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#formato" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Formato
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#intestazione-comune" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Intestazione comune
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tipi-di-pacchetto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tipi di pacchetto
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tipi di pacchetto">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#emergenza-0x7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Emergenza - 0x7
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ridotto-0x5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ridotto - 0x5
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ackadr-0xc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ACK/ADR - 0xC
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stato-link-0x8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Stato link - 0x8
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#comando-servizio-0xe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando servizio - 0xE
       
     </span>
   </a>
@@ -2356,10 +2489,54 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#sincronizzazione-e-feedback-loop" class="md-nav__link">
+  <a href="#contenuto-e-frequenze-per-modo" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Sincronizzazione e Feedback Loop
+        Contenuto e frequenze per modo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#salvataggio-sulla-microsd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Salvataggio sulla MicroSD
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cambio-modo-e-sincronizzazione" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cambio modo e sincronizzazione
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scelta-della-frequenza-di-trasmissione" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scelta della frequenza di trasmissione
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#compatibilita-e-versioni" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Compatibilità e versioni
       
     </span>
   </a>
@@ -2599,7 +2776,7 @@
   <a href="#ecu-0x100-200-hz" class="md-nav__link">
     <span class="md-ellipsis">
       
-        ECU – 0x100 – 200 Hz
+        ECU - 0x100 - 200 Hz
       
     </span>
   </a>
@@ -2621,7 +2798,7 @@
   <a href="#inverter-sinistro-0x101-200-hz" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Inverter sinistro – 0x101 – 200 Hz
+        Inverter sinistro - 0x101 - 200 Hz
       
     </span>
   </a>
@@ -2632,7 +2809,7 @@
   <a href="#inverter-destro-0x102-200-hz" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Inverter destro – 0x102 – 200 Hz
+        Inverter destro - 0x102 - 200 Hz
       
     </span>
   </a>
@@ -2643,7 +2820,7 @@
   <a href="#emma-veloce-0x103-200-hz" class="md-nav__link">
     <span class="md-ellipsis">
       
-        EMMA veloce – 0x103 – 200 Hz
+        EMMA veloce - 0x103 - 200 Hz
       
     </span>
   </a>
@@ -2654,7 +2831,7 @@
   <a href="#emma-lenta-1-0x110-5-hz" class="md-nav__link">
     <span class="md-ellipsis">
       
-        EMMA lenta 1 – 0x110 – 5 Hz
+        EMMA lenta 1 - 0x110 - 5 Hz
       
     </span>
   </a>
@@ -2665,7 +2842,18 @@
   <a href="#emma-lenta-2-0x111-5-hz" class="md-nav__link">
     <span class="md-ellipsis">
       
-        EMMA lenta 2 – 0x111 – 5 Hz
+        EMMA lenta 2 - 0x111 - 5 Hz
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scale-dei-segnali" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scale dei segnali
       
     </span>
   </a>
@@ -2938,6 +3126,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#scelta-del-canale" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scelta del canale
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -3193,11 +3392,122 @@
   
 </li>
         
-          <li class="md-nav__item">
-  <a href="#modi-di-emergenza" class="md-nav__link">
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#protocollo-radio" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Modi di emergenza
+        Protocollo radio
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Protocollo radio">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#architettura" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Architettura
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#formato" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Formato
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#intestazione-comune" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Intestazione comune
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tipi-di-pacchetto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tipi di pacchetto
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tipi di pacchetto">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#emergenza-0x7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Emergenza - 0x7
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ridotto-0x5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ridotto - 0x5
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ackadr-0xc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ACK/ADR - 0xC
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stato-link-0x8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Stato link - 0x8
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#comando-servizio-0xe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Comando servizio - 0xE
       
     </span>
   </a>
@@ -3210,10 +3520,54 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#sincronizzazione-e-feedback-loop" class="md-nav__link">
+  <a href="#contenuto-e-frequenze-per-modo" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Sincronizzazione e Feedback Loop
+        Contenuto e frequenze per modo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#salvataggio-sulla-microsd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Salvataggio sulla MicroSD
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cambio-modo-e-sincronizzazione" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cambio modo e sincronizzazione
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scelta-della-frequenza-di-trasmissione" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scelta della frequenza di trasmissione
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#compatibilita-e-versioni" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Compatibilità e versioni
       
     </span>
   </a>
@@ -3258,8 +3612,8 @@
 <strong>Nominativo progetto - Julia</strong></p>
 <hr />
 <h2 id="obiettivo-del-progetto">Obiettivo del progetto</h2>
-<p>L'obiettivo è progettare produrre e programmare una scheda di telemetria che supporti sia l'acquisizione dati in locale che la telemetria wireless. La motivazione che ci ha spinto ad iniziare il presente progetto è la necessità di avere un supporto tecnologico più robusto, sia dal punto di vista elettrico che dal punto di vista della trasmissione dati.</p>
-<p>La scheda utilizzerà una trasmissione LoRa a 2.4GHz per garantire un'adeguata portata del segnale e una relativamente alta sopportazione dei disturbi elettromagnetici. A supporto di future necessità verrà scelto un modulo di trasmissione che sia in grado di trasmettere anche segnali in modalità FSK e FLRC, che gli sbloccano una capacità di canale molto più ampia se ci si trova entro una data distanza. Maggiori informazioni verranno fornite nel prossimo capitolo.</p>
+<p>L'obiettivo è progettare, produrre e programmare una scheda di telemetria che supporti sia l'acquisizione dati in locale che la telemetria wireless. La motivazione che ci ha spinto ad iniziare il presente progetto è la necessità di avere un supporto tecnologico più robusto, sia dal punto di vista elettrico che dal punto di vista della trasmissione dati.</p>
+<p>La scheda utilizzerà una trasmissione LoRa a 2.4GHz per garantire un'adeguata portata del segnale e un'alta sopportazione dei disturbi elettromagnetici. A supporto di future necessità verrà scelto un modulo di trasmissione che sia in grado di trasmettere anche segnali in modalità FSK e FLRC, che gli sbloccano una capacità di canale molto più ampia se ci si trova entro una data distanza. Maggiori informazioni verranno fornite nel prossimo capitolo.</p>
 <p>Per la persistenza in locale si è optato per una semplice scheda MicroSD.</p>
 <p>I dati verranno ricevuti dalla scheda attraverso una linea CAN FD.</p>
 <p>Per semplicità di progettazione la ground station sarà la copia della stazione in auto.</p>
@@ -3278,9 +3632,9 @@
 <tbody>
 <tr>
 <td>F1</td>
-<td>Salvare in locale tutti i pacchetti ricevuti dal CAN FD, alla frequenza originale e senza perdite</td>
-<td><code>TelemetryPacket_t</code> a 200 Hz, EMMA a 5 Hz</td>
-<td>Confronto tra numeri di sequenza e log SD</td>
+<td>Salvare in locale tutti i pacchetti ricevuti dal CAN FD, alla frequenza originale, senza perdite e in ogni modo</td>
+<td>Completo A e B a 200 Hz, EMMA a 5 Hz</td>
+<td>Numero di sequenza e tempo della centralina nel log SD</td>
 </tr>
 <tr>
 <td>F2</td>
@@ -3291,13 +3645,13 @@
 <tr>
 <td>F3</td>
 <td>Adattare automaticamente modulazione e data rate alla qualità del collegamento (ADR)</td>
-<td>scala dei modi 1–9</td>
+<td>scala dei modi 1-9</td>
 <td>Simulatore e prove in pista</td>
 </tr>
 <tr>
 <td>F4</td>
 <td>Collegamento bidirezionale: la ground station invia alla vettura le metriche del link e i comandi di cambio modo</td>
-<td>—</td>
+<td>-</td>
 <td>Prove al banco</td>
 </tr>
 <tr>
@@ -3309,7 +3663,7 @@
 <tr>
 <td>F6</td>
 <td>Segnalare a terra l'età di ogni dato, il modo in uso, il margine e il PER</td>
-<td>—</td>
+<td>-</td>
 <td>Ispezione della GUI</td>
 </tr>
 </tbody>
@@ -3328,7 +3682,7 @@
 <tr>
 <td>P1</td>
 <td>Copertura</td>
-<td>tutto il circuito, distanza massima box–vettura</td>
+<td>tutto il circuito, distanza massima box-vettura</td>
 <td>Prove in pista</td>
 </tr>
 <tr>
@@ -3383,7 +3737,7 @@
 <tr>
 <td>V2</td>
 <td>Banda</td>
-<td>2400–2483,5 MHz, canale fisso</td>
+<td>2400-2483,5 MHz, canale fisso scelto prima della sessione (vedi <em>Scelta del canale</em>)</td>
 <td>EN 300 328, clausola 1</td>
 </tr>
 <tr>
@@ -3418,7 +3772,7 @@
 </thead>
 <tbody>
 <tr>
-<td>5–9</td>
+<td>5-9</td>
 <td>FLRC, FSK</td>
 <td>Pacchetto completo + EMMA</td>
 <td>20 Hz + 5 Hz</td>
@@ -3426,38 +3780,40 @@
 <tr>
 <td>4</td>
 <td>LoRa SF7/812</td>
-<td>Pacchetto ridotto (≤ 127 B) + EMMA ridotto</td>
-<td>10–20 Hz + 1 Hz</td>
+<td>Pacchetto ridotto (54 B) + EMMA</td>
+<td>20 Hz + 1 Hz</td>
 </tr>
 <tr>
 <td>3</td>
 <td>LoRa SF9/812</td>
-<td>Pacchetto ridotto</td>
-<td>~5 Hz</td>
+<td>Pacchetto ridotto (54 B)</td>
+<td>5 Hz</td>
 </tr>
 <tr>
-<td>1–2</td>
-<td>LoRa SF11, SF12</td>
-<td>Pacchetto di emergenza (~32 B: stati, errori, SDC, temperature critiche, SoC)</td>
-<td>0,5–1 Hz</td>
+<td>1-2</td>
+<td>LoRa SF12, SF11</td>
+<td>Pacchetto di emergenza (28 B: stati, errori, SDC, temperature critiche, SoC)</td>
+<td>0,5 Hz (modo 1), 1 Hz (modo 2)</td>
 </tr>
 </tbody>
 </table>
-<p>I limiti di frequenza derivano dal tempo in aria: a SF7/812 un pacchetto da 127 B occupa circa 33 ms, quindi a 20 Hz il canale è occupato per circa il 66% del tempo, senza contare gli ACK; a SF12/406 un pacchetto da 32 B occupa circa 640 ms.</p>
+<p>_(formato in <em>Protocollo radio)</em></p>
+<p>Questa tabella riguarda solo la radio: sulla MicroSD si salvano sempre i dati completi alla frequenza originale, qualunque sia il modo in uso, anche in emergenza o senza collegamento.</p>
+<p>I limiti di frequenza derivano dal tempo in aria: a SF7/812 un pacchetto ridotto, 61 B con l'intestazione, occupa circa 18 ms, quindi a 20 Hz il canale è occupato per circa il 36% del tempo, senza contare i pacchetti EMMA e gli ACK; a SF12/406 un pacchetto di emergenza, 35 B con l'intestazione, occupa circa 600 ms. I calcoli completi sono in <em>Contenuto e frequenze per modo</em>.</p>
 <h2 id="gestione-della-banda">Gestione della Banda</h2>
 <p>Questa sezione del documento punta a verificare che il carico di dati sia in linea con la capacità di canale di LoRa. Qualora non fosse sufficiente si esploreranno alcuni possibili algoritmi per introdurre un datarate variabile basato sulle misurazione in tempo reale della potenza del segnale da parte del modulo di trasmissione integrato.</p>
 <p>Il firmware dell'ECU gestisce l'acquisizione dei dati serializzando due pacchetti strutturati in C privi di padding grazie all'istruzione <code>__attribute__((packed))</code>, entrambi validati da un codice a ridondanza ciclica CRC16 per identificare e scartare i pacchetti corrotti:</p>
 <ul>
 <li>
-<p>Il primo pacchetto <code>TelemetryPacket_t</code> arriva dalla centralina e contiene i dati dei sensori, i parametri dell'inverter, le macchine a stati e le elaborazioni dinamiche che fa la ECU. Il pacchetto pesa <code>204byte</code> e viene trasmesso a 200Hz
+<p>Il primo pacchetto <code>TelemetryPacket_t</code> arriva dalla centralina e contiene i dati dei sensori, i parametri dell'inverter, le macchine a stati e le elaborazioni dinamiche che fa la ECU. Il pacchetto pesa <code>204B</code> e viene trasmesso a 200Hz
 <div class="highlight"><pre><span></span><code><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">__attribute__</span><span class="p">((</span><span class="n">packed</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
 <span class="c1">// --- Telemetry packet id and metadata ---</span>
 <span class="kt">uint8_t</span><span class="w"> </span><span class="n">startByte1</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0xCC</span>
 <span class="kt">uint8_t</span><span class="w"> </span><span class="n">startByte2</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0x11</span>
 <span class="kt">uint32_t</span><span class="w"> </span><span class="n">timestamp</span><span class="p">;</span><span class="w"> </span><span class="c1">// Incremental</span>
 <span class="c1">// --- Wheel velocities ---</span>
-<span class="kt">float</span><span class="w"> </span><span class="n">front_left_velocity</span><span class="p">;</span><span class="w"> </span><span class="c1">// km/h</span>
-<span class="kt">float</span><span class="w"> </span><span class="n">front_right_velocity</span><span class="p">;</span><span class="w"> </span><span class="c1">// km/h</span>
+<span class="kt">float</span><span class="w"> </span><span class="n">front_left_velocity</span><span class="p">;</span><span class="w"> </span><span class="c1">// m/s</span>
+<span class="kt">float</span><span class="w"> </span><span class="n">front_right_velocity</span><span class="p">;</span><span class="w"> </span><span class="c1">// m/s</span>
 <span class="kt">float</span><span class="w"> </span><span class="n">rear_left_velocity</span><span class="p">;</span><span class="w"> </span><span class="c1">// m/s</span>
 <span class="kt">float</span><span class="w"> </span><span class="n">rear_right_velocity</span><span class="p">;</span><span class="w"> </span><span class="c1">// m/s</span>
 <span class="c1">// --- Suspension length ---</span>
@@ -3497,12 +3853,12 @@
 <span class="kt">float</span><span class="w"> </span><span class="n">final_torque_target_L</span><span class="p">;</span><span class="w"> </span><span class="c1">// nm</span>
 <span class="kt">float</span><span class="w"> </span><span class="n">final_torque_target_R</span><span class="p">;</span><span class="w"> </span><span class="c1">// nm</span>
 <span class="c1">// --- Inverter Internal Data ---</span>
-<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_L_torqueCurrent</span><span class="p">;</span><span class="w"> </span><span class="c1">// Raw data A?</span>
-<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_L_magnetizingCurrent</span><span class="p">;</span><span class="w"> </span><span class="c1">// Raw data A?</span>
-<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_L_tempMotor</span><span class="p">;</span><span class="w"> </span><span class="c1">// °C</span>
-<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_R_torqueCurrent</span><span class="p">;</span><span class="w"> </span><span class="c1">// Raw data A?</span>
-<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_R_magnetizingCurrent</span><span class="p">;</span><span class="w"> </span><span class="c1">// Raw data A?</span>
-<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_R_tempMotor</span><span class="p">;</span><span class="w"> </span><span class="c1">// °C</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_L_torqueCurrent</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 A</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_L_magnetizingCurrent</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 A</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_L_tempMotor</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 °C</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_R_torqueCurrent</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 A</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_R_magnetizingCurrent</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 A</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_R_tempMotor</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 °C</span>
 <span class="c1">// --- External Thermal Data ---</span>
 <span class="kt">float</span><span class="w"> </span><span class="n">left_coolant_temp</span><span class="p">;</span><span class="w"> </span><span class="c1">// °C</span>
 <span class="kt">float</span><span class="w"> </span><span class="n">right_coolant_temp</span><span class="p">;</span><span class="w"> </span><span class="c1">// °C</span>
@@ -3532,12 +3888,12 @@
 <span class="kt">uint16_t</span><span class="w"> </span><span class="n">inv_R_dc_bus_voltage_monitoring</span><span class="p">;</span>
 <span class="kt">uint16_t</span><span class="w"> </span><span class="n">inv_L_controller_enable</span><span class="p">;</span>
 <span class="kt">uint16_t</span><span class="w"> </span><span class="n">inv_R_controller_enable</span><span class="p">;</span>
-<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_L_temperature_internal</span><span class="p">;</span><span class="w"> </span><span class="c1">// °C</span>
-<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_R_temperature_internal</span><span class="p">;</span><span class="w"> </span><span class="c1">// °C</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_L_temperature_internal</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 °C</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_R_temperature_internal</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 °C</span>
 <span class="kt">uint32_t</span><span class="w"> </span><span class="n">inv_L_actual_power_value</span><span class="p">;</span><span class="w"> </span><span class="c1">// W?</span>
 <span class="kt">uint32_t</span><span class="w"> </span><span class="n">inv_R_actual_power_value</span><span class="p">;</span><span class="w"> </span><span class="c1">// W?</span>
-<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_L_temperature_external</span><span class="p">;</span><span class="w"> </span><span class="c1">// °C</span>
-<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_R_temperature_external</span><span class="p">;</span><span class="w"> </span><span class="c1">// °C</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_L_temperature_external</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 °C</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">inv_R_temperature_external</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 °C</span>
 
 <span class="c1">// Inverter internal temperatures</span>
 <span class="kt">uint16_t</span><span class="w"> </span><span class="n">inv_L_temp_igbt</span><span class="p">;</span><span class="w"> </span><span class="c1">// °C</span>
@@ -3546,12 +3902,12 @@
 <span class="kt">uint16_t</span><span class="w"> </span><span class="n">inv_R_temp</span><span class="p">;</span><span class="w"> </span><span class="c1">// °C</span>
 
 <span class="c1">// IMU Data</span>
-<span class="kt">uint16_t</span><span class="w"> </span><span class="n">IMU_gyro_x</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 mdps (millidegree per second)</span>
-<span class="kt">uint16_t</span><span class="w"> </span><span class="n">IMU_gyro_y</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 mdps (millidegree per second)</span>
-<span class="kt">uint16_t</span><span class="w"> </span><span class="n">IMU_gyro_z</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 mdps (millidegree per second)</span>
-<span class="kt">uint16_t</span><span class="w"> </span><span class="n">IMU_acc_x</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 mg</span>
-<span class="kt">uint16_t</span><span class="w"> </span><span class="n">IMU_acc_y</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 mg</span>
-<span class="kt">uint16_t</span><span class="w"> </span><span class="n">IMU_acc_z</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 mg</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">IMU_gyro_x</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 deg/s</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">IMU_gyro_y</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 deg/s</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">IMU_gyro_z</span><span class="p">;</span><span class="w"> </span><span class="c1">// 0.1 deg/s</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">IMU_acc_x</span><span class="p">;</span><span class="w"> </span><span class="c1">// 1 mg</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">IMU_acc_y</span><span class="p">;</span><span class="w"> </span><span class="c1">// 1 mg</span>
+<span class="kt">int16_t</span><span class="w"> </span><span class="n">IMU_acc_z</span><span class="p">;</span><span class="w"> </span><span class="c1">// 1 mg</span>
 
 <span class="c1">// --- CRC for corrupted packages ---</span>
 <span class="kt">uint16_t</span><span class="w"> </span><span class="n">crc16</span><span class="p">;</span><span class="w"> </span><span class="c1">// CRC16</span>
@@ -3600,31 +3956,31 @@ La frequenza dei 433Mhz non è praticabile per via del suo ridotto bitrate, quin
 </thead>
 <tbody>
 <tr>
-<td>863.0 – 868.0 MHz</td>
+<td>863.0 - 868.0 MHz</td>
 <td>25 mW EIRP</td>
 <td>0.1% o 1%</td>
 <td>Varia per sotto-banda. La 868.0-868.6 MHz ha DC 1%</td>
 </tr>
 <tr>
-<td>868.0 – 868.6 MHz</td>
+<td>868.0 - 868.6 MHz</td>
 <td>25 mW EIRP</td>
 <td>1%</td>
 <td>Uso generale LoRa/ LoRaWAN</td>
 </tr>
 <tr>
-<td>868.7 – 869.2 MHz</td>
+<td>868.7 - 869.2 MHz</td>
 <td>25 mW EIRP</td>
 <td>0.1%</td>
 <td>Uso generale, duty cycle molto restrittivo</td>
 </tr>
 <tr>
-<td>869.4 – 869.65 MHz</td>
+<td>869.4 - 869.65 MHz</td>
 <td>500 mW EIRP</td>
 <td>10%</td>
 <td><strong>Sub-banda usata da MeshCore e Meshtastic</strong></td>
 </tr>
 <tr>
-<td>869.7 – 870.0 MHz</td>
+<td>869.7 - 870.0 MHz</td>
 <td>25 mW EIRP</td>
 <td>1%</td>
 <td>Uso generale</td>
@@ -3638,7 +3994,7 @@ La frequenza dei 433Mhz non è praticabile per via del suo ridotto bitrate, quin
 </tbody>
 </table>
 <h4 id="analisi-bottleneck">Analisi Bottleneck</h4>
-<p>Sommando i flussi dei due pacchetti di telemetria si ottiene un totale di flusso di 329,44kbps, che pur essendo ridotto, è comunque eccessivo per il modulo LoRa che nella sua modalità SF7/812 ha una capacità di canale effettiva di 30,8kbps. Risulta quindi fisicamente impossibile trasmettere l'intero flusso dati in tempo reale via radio senza incorrere in saturazione della banda, collisioni o svuotamento incontrollato del FIFO di trasmissione.</p>
+<p>Sommando i flussi dei due pacchetti di telemetria si ottiene un totale di flusso di 329,64kbps, che pur essendo ridotto, è comunque eccessivo per il modulo LoRa che nella sua modalità SF7/812 ha una capacità di canale effettiva di 30,8kbps. Risulta quindi fisicamente impossibile trasmettere l'intero flusso dati in tempo reale via radio senza incorrere in saturazione della banda, collisioni o svuotamento incontrollato del FIFO di trasmissione.</p>
 <p>Inoltre le leggi europee vietano di sfruttare tutta la banda teorica della frequenza 868MHz con la clausola del duty cycle, che abbatte drasticamente la capacità di canale e rende l'utilizzo di questa portante pressoché impossibile.
 Per risolvere questa criticità, il progetto adotta una strategia ibrida basata su una mitigazione software e un cambio di portante.</p>
 <h4 id="gestione-del-dato-software">Gestione del Dato (Software)</h4>
@@ -3648,9 +4004,9 @@ Per risolvere questa criticità, il progetto adotta una strategia ibrida basata 
 <p>Per superare i limiti di legge legati al Duty Cycle degli 868 MHz e avere un margine di banda adeguato, la scelta hardware è ricaduta sul modulo <strong>Ebyte E28-2G4M27SX</strong>. Questo componente è basato sul transceiver Semtech SX1280, che trasporta la tecnologia LoRa sulla banda dei 2.4 GHz.</p>
 <p>Questa scelta sblocca vantaggi operativi fondamentali per la telemetria:</p>
 <ul>
-<li><strong>Duty Cycle al 100%:</strong> Operando a 2.4 GHz e sotto ai 10 dBm EIRP, la vettura può trasmettere dati in modo continuo senza pause forzate, garantendo fluidità alla dashboard dei box.</li>
+<li><strong>Duty Cycle al 100%:</strong> Operando a 2.4 GHz e sotto i 10 dBm EIRP, la vettura può trasmettere dati in modo continuo senza pause forzate, garantendo fluidità alla dashboard dei box.</li>
 <li><strong>Triplice Modulazione:</strong> Il chip supporta la modalità LoRa classica (fino a 253 kbps per la massima resistenza ai disturbi dell'inverter), la modalità FSK (fino a 2.0 Mbps per alta velocità) e la rivoluzionaria modalità <strong>FLRC</strong> (Fast Long Range Communication).</li>
-<li><strong>Throughput Elevato in FLRC:</strong> Questa modulazione proprietaria garantisce velocità fino a <strong>1.3 Mbps</strong>, tollerando al contempo un moderato rumore condotto con SNR leggermente negativi o poco sopra il rumore.</li>
+<li><strong>Throughput Elevato in FLRC:</strong> Questa modulazione proprietaria garantisce velocità fino a <strong>1.3 Mbps</strong>, tollerando al contempo un moderato rumore condotto con SNR  poco sopra il rumore.</li>
 <li><strong>Potenza e Sensibilità:</strong> Il modulo integra un amplificatore che può spingere fino a 27 dBm (l’EIRP va ridotta sotto i 10 dBm per compliance ETSI in Europa) e riceve segnali fino a -132 dBm in modalità ad alta sensibilità.</li>
 <li><strong>Globalmente accettata:</strong> La banda 2.4 GHz ISM è libera e utilizzabile in tutto il mondo, requisito cruciale per le competizioni estere del team.</li>
 </ul>
@@ -3781,13 +4137,13 @@ Per risolvere questa criticità, il progetto adotta una strategia ibrida basata 
 <td><strong>647</strong></td>
 <td><strong>InverterLeftValues1</strong></td>
 <td><strong>INV_L</strong></td>
-<td>AMK_bSystemReady, AMK_bError, AMK_bWarn, AMK_bQuitDcOn, AMK_bDcOn, AMK_bQuitInverterOn, AMK_bInverterOn, AMK_bDerating, RL_ActualVelocity, RL_MagnetizingCurrent, RL_TorqueCurrent</td>
+<td>AMK_bSystemReady, AMK_bError, AMK_bWarn, AMK_bQuitDcOn, AMK_bDcOn, AMK_bQuitInverterOn, AMK_bInverterOn, AMK_bDerating, RL_ActualVelocity, RL_TorqueCurrent, RL_MagnetizingCurrent</td>
 </tr>
 <tr>
 <td><strong>648</strong></td>
 <td><strong>InverterRightValues1</strong></td>
 <td><strong>INV_R</strong></td>
-<td>AMK_bSystemReady, AMK_bError, AMK_bWarn, AMK_bQuitDcOn, AMK_bDcOn, AMK_bQuitInverterOn, AMK_bInverterOn, AMK_bDerating, RR_ActualVelocity, RR_MagnetizingCurrent, RR_TorqueCurrent</td>
+<td>AMK_bSystemReady, AMK_bError, AMK_bWarn, AMK_bQuitDcOn, AMK_bDcOn, AMK_bQuitInverterOn, AMK_bInverterOn, AMK_bDerating, RR_ActualVelocity, RR_TorqueCurrent, RR_MagnetizingCurrent</td>
 </tr>
 <tr>
 <td><strong>649</strong></td>
@@ -4160,7 +4516,8 @@ Per risolvere questa criticità, il progetto adotta una strategia ibrida basata 
 </tbody>
 </table>
 <p>Come mostra la tabella, con il CAN classico a 500 kb/s il carico supera il 140%: il problema non è la quantità di dati, ma l'overhead. Ogni frame trasporta al massimo 8 byte, mentre arbitrazione, CRC, ACK e fine frame ne occupano da soli circa 50 bit, quindi con 28 frame a 200 Hz la maggior parte del tempo di bus è spesa in intestazioni.</p>
-<p>Per questo la scheda di telemetria riceve i dati su una linea CAN FD dedicata, che collega solo l'ECU e la scheda. L'ECU riceve i messaggi dalle altre linee della vettura e li inoltra raggruppati in frame più grandi: il CAN FD ammette payload fino a 64 byte e trasmette la fase dati a velocità maggiore. La scheda di telemetria ricompone poi i frame nei pacchetti <code>TelemetryPacket_t</code> e <code>TelemetryPacket_EMMA_t</code>, che vengono salvati su MicroSD e trasmessi via radio.</p>
+<p>Il calcolo comprende anche i messaggi 392, 393 e 263, che transitano sulle linee della vettura ma non vengono inoltrati alla scheda (vedi <em>Messaggi non inoltrati</em>). Senza di essi il carico sarebbe comunque del 133,5%.</p>
+<p>Per questo la scheda di telemetria riceve i dati su una linea CAN FD dedicata, che collega solo l'ECU e la scheda. L'ECU riceve i messaggi dalle altre linee della vettura e li inoltra raggruppati in frame più grandi: il CAN FD ammette payload fino a 64 byte e trasmette la fase dati a velocità maggiore. La scheda di telemetria riunisce poi i frame nei pacchetti descritti in <em>Protocollo radio</em>, che vengono salvati su MicroSD e trasmessi via radio.</p>
 <p>I dati sono raggruppati per origine:</p>
 <table>
 <thead>
@@ -4180,26 +4537,26 @@ Per risolvere questa criticità, il progetto adotta una strategia ibrida basata 
 </tr>
 <tr>
 <td>Inverter sinistro</td>
-<td>Comandi e valori inverter sinistro</td>
+<td>Valori inverter sinistro</td>
 <td>48 B</td>
 <td>200 Hz</td>
 </tr>
 <tr>
 <td>Inverter destro</td>
-<td>Comandi e valori inverter destro</td>
+<td>Valori inverter destro</td>
 <td>48 B</td>
 <td>200 Hz</td>
 </tr>
 <tr>
 <td>EMMA veloce</td>
-<td>Stato, display, giroscopio, accelerometro</td>
+<td>Stato, SoC, giroscopio, accelerometro</td>
 <td>24 B</td>
 <td>200 Hz</td>
 </tr>
 <tr>
 <td>EMMA lenta 1, 2</td>
-<td>Diagnostica, tensioni e temperature dei moduli</td>
-<td>2 × 64 B</td>
+<td>Tensioni e temperature dei moduli</td>
+<td>2 × 48 B</td>
 <td>5 Hz</td>
 </tr>
 </tbody>
@@ -4221,7 +4578,7 @@ Per risolvere questa criticità, il progetto adotta una strategia ibrida basata 
 <tr>
 <td>CAN FD, 500 kb/s arbitrazione / 2 Mb/s dati</td>
 <td>810</td>
-<td>25,8%</td>
+<td>25,7%</td>
 </tr>
 <tr>
 <td>CAN FD, 500 kb/s arbitrazione / 5 Mb/s dati</td>
@@ -4231,10 +4588,10 @@ Per risolvere questa criticità, il progetto adotta una strategia ibrida basata 
 </tbody>
 </table>
 <p><em>Calcolo nel caso peggiore di bit stuffing; CRC a 17 o 21 bit; payload arrotondato ai valori ammessi dal DLC.</em></p>
-<p>Con una fase dati a 2 Mb/s il carico scende al 25,8%, lasciando spazio ai messaggi di servizio (parametri modificabili e limiti di coppia). Il TCAN4550 supporta velocità maggiori, che restano un margine disponibile.</p>
+<p>Con una fase dati a 2 Mb/s il carico scende al 25,7%, lasciando spazio ai messaggi di servizio (parametri modificabili e limiti di coppia). Il TCAN4550 supporta velocità maggiori, che restano un margine disponibile.</p>
 <h4 id="formato-dei-nuovi-messaggi">Formato dei nuovi messaggi</h4>
 <div class="highlight"><pre><span></span><code>title: Prestazioni
-La nuova configurazione non deve assolutamente essere vista o eseguita come una scompattazione dei messaggi che viaggiano sulla linea. Una volta arrivati alla centralina dalle varie periferiche bisogna solamente copiare nell'area di memoria dedicata al prossimo messaggio completo di telemetria da mandare alla scheda.
+La nuova configurazione non deve assolutamente essere vista o eseguita come una scompattazione dei messaggi che viaggiano sulla linea. Una volta arrivati alla centralina, tramite le varie periferiche, bisogna solamente copiare nell'area di memoria dedicata al prossimo messaggio completo di telemetria da mandare alla scheda.
 </code></pre></div>
 <p>Per riuscire a compattare i messaggi bisogna definire una nuova struttura intermedia dei dati che passeranno solo sulla linea CAN FD tra la centralina e la scheda di telemetria. </p>
 <p>Nelle prossime sezioni verranno definite queste strutture, che sono state divise in base a:</p>
@@ -4242,7 +4599,7 @@ La nuova configurazione non deve assolutamente essere vista o eseguita come una 
 <li>Pertinenza dei dati tra di loro</li>
 <li>Frequenza di invio</li>
 </ul>
-<h5 id="ecu-0x100-200-hz">ECU – <code>0x100</code> – 200 Hz</h5>
+<h5 id="ecu-0x100-200-hz">ECU - <code>0x100</code> - 200 Hz</h5>
 <table>
 <thead>
 <tr>
@@ -4256,7 +4613,7 @@ La nuova configurazione non deve assolutamente essere vista o eseguita come una 
 <tr>
 <td>0</td>
 <td>288 ECU_Time</td>
-<td>timestamp</td>
+<td>timestamp <span class="arithmatex">\(t_{ECU}\)</span>, millisecondi dall'avvio della centralina</td>
 <td>4</td>
 </tr>
 <tr>
@@ -4447,7 +4804,7 @@ La nuova configurazione non deve assolutamente essere vista o eseguita come una 
 </tr>
 <tr>
 <td>61</td>
-<td>—</td>
+<td>-</td>
 <td>padding</td>
 <td>3</td>
 </tr>
@@ -4460,8 +4817,55 @@ La nuova configurazione non deve assolutamente essere vista o eseguita come una 
 </tbody>
 </table>
 <h5 id="messaggi-non-inoltrati">Messaggi non inoltrati</h5>
-<p>I segnali di 293, 297 e 298 sono copie scalate di 257, 647/648 e 649/656, già presenti nei frame inverter ed EMMA. La conversione di scala può essere fatta dal software della scheda di telemetria o dal software di telemetria su pc, senza dover appesantire ulteriormente la linea CAN 3.</p>
-<h5 id="inverter-sinistro-0x101-200-hz">Inverter sinistro – <code>0x101</code> – 200 Hz</h5>
+<p>I segnali di 293, 297 e 298 sono copie scalate di 257, 647/648 e 649/656, già presenti nei frame inverter ed EMMA ==🔴 (Manca spiegazione) ==. La conversione di scala viene fatta dal software di terra, senza dover appesantire ulteriormente la linea CAN 3 (vedi <em>Scale dei segnali</em>).</p>
+<p>Non vengono inoltrati nemmeno i segnali che non servono all'analisi o che sono già presenti altrove: occuperebbero banda sul CAN FD e via radio senza aggiungere informazioni.</p>
+<table>
+<thead>
+<tr>
+<th>Segnale</th>
+<th>Messaggio originale</th>
+<th>Motivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Comandi, setpoint e limiti di coppia degli inverter</td>
+<td>392, 393</td>
+<td>i limiti sono statici; la coppia richiesta è già in <code>final_torque_target_*</code></td>
+</tr>
+<tr>
+<td>Bit di stato AMK</td>
+<td>647, 648</td>
+<td>non servono all'analisi; gli errori sono in <code>ErrorInfo</code></td>
+</tr>
+<tr>
+<td>ActualVelocity</td>
+<td>647, 648</td>
+<td>la ECU la converte in <code>rear_left_velocity</code> e <code>rear_right_velocity</code>, già in <code>0x100</code></td>
+</tr>
+<tr>
+<td>voltage, max_temperature</td>
+<td>264</td>
+<td>la tensione è già nel messaggio 257; la massima si ricava dalle temperature dei moduli</td>
+</tr>
+<tr>
+<td>devState, ioState, protections</td>
+<td>263</td>
+<td>non servono all'analisi; gli errori principali sono nei flag del messaggio 257</td>
+</tr>
+<tr>
+<td>IMDInsulationValue</td>
+<td>261</td>
+<td>già in <code>0x100</code></td>
+</tr>
+<tr>
+<td>pcbTemp</td>
+<td>262</td>
+<td>non serve all'analisi</td>
+</tr>
+</tbody>
+</table>
+<h5 id="inverter-sinistro-0x101-200-hz">Inverter sinistro - <code>0x101</code> - 200 Hz</h5>
 <table>
 <thead>
 <tr>
@@ -4474,43 +4878,7 @@ La nuova configurazione non deve assolutamente essere vista o eseguita come una 
 <tbody>
 <tr>
 <td>0</td>
-<td>392 InverterLeftSendMessage</td>
-<td>bInverterOn, bDcOn, bEnable, bErrorReset (control word)</td>
-<td>2</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td>torqueSetpoint</td>
-<td>2</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td>positiveTorqueLimit</td>
-<td>2</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td>negativeTorqueLimit</td>
-<td>2</td>
-</tr>
-<tr>
-<td>8</td>
 <td>647 InverterLeftValues1</td>
-<td>AMK_bSystemReady, bError, bWarn, bQuitDcOn, bDcOn, bQuitInverterOn, bInverterOn, bDerating (status word)</td>
-<td>2</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td>RL_ActualVelocity</td>
-<td>2</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
 <td>MagnetizingCurrent</td>
 <td>2</td>
 </tr>
@@ -4521,7 +4889,7 @@ La nuova configurazione non deve assolutamente essere vista o eseguita come una 
 <td>2</td>
 </tr>
 <tr>
-<td>16</td>
+<td>4</td>
 <td>649 InverterLeftValues2</td>
 <td>TempMotor</td>
 <td>2</td>
@@ -4545,7 +4913,7 @@ La nuova configurazione non deve assolutamente essere vista o eseguita come una 
 <td>2</td>
 </tr>
 <tr>
-<td>24</td>
+<td>12</td>
 <td>657 InverterLeftValues3</td>
 <td>torqueFeedback</td>
 <td>2</td>
@@ -4563,7 +4931,7 @@ La nuova configurazione non deve assolutamente essere vista o eseguita come una 
 <td>2</td>
 </tr>
 <tr>
-<td>32</td>
+<td>20</td>
 <td>659 InverterLeftValues4</td>
 <td>DCBusVoltage</td>
 <td>2</td>
@@ -4587,7 +4955,7 @@ La nuova configurazione non deve assolutamente essere vista o eseguita come una 
 <td>2</td>
 </tr>
 <tr>
-<td>40</td>
+<td>28</td>
 <td>661 InverterLeftValues5</td>
 <td>actualPowerValue</td>
 <td>4</td>
@@ -4599,22 +4967,22 @@ La nuova configurazione non deve assolutamente essere vista o eseguita come una 
 <td>2</td>
 </tr>
 <tr>
-<td>46</td>
-<td>—</td>
+<td>34</td>
+<td>-</td>
 <td>padding</td>
-<td>2</td>
+<td>14</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td><strong>Totale: 46 B utili, DLC 48</strong></td>
+<td><strong>Totale: 34 B utili, DLC 48</strong></td>
 <td><strong>48</strong></td>
 </tr>
 </tbody>
 </table>
-<h5 id="inverter-destro-0x102-200-hz">Inverter destro – <code>0x102</code> – 200 Hz</h5>
-<p>Stessa struttura e stessi offset, con i messaggi 393, 648 (<code>status word</code>, <code>RR_ActualVelocity</code>, RR_<code>MagnetizingCurrent</code>, <code>RR_TorqueCurrent</code>), 656, 658, 660 e 662. <strong>Totale: 46 B utili, DLC 48.</strong></p>
-<h5 id="emma-veloce-0x103-200-hz">EMMA veloce – <code>0x103</code> – 200 Hz</h5>
+<h5 id="inverter-destro-0x102-200-hz">Inverter destro - <code>0x102</code> - 200 Hz</h5>
+<p>Stessa struttura e stessi offset, con i messaggi 648 (<code>RR_MagnetizingCurrent</code>, <code>RR_TorqueCurrent</code>), 656, 658, 660 e 662. <strong>Totale: 34 B utili, DLC 48.</strong></p>
+<h5 id="emma-veloce-0x103-200-hz">EMMA veloce - <code>0x103</code> - 200 Hz</h5>
 <table>
 <thead>
 <tr>
@@ -4651,24 +5019,6 @@ La nuova configurazione non deve assolutamente essere vista o eseguita come una 
 </tr>
 <tr>
 <td>8</td>
-<td>264 EMMA_DisplayData</td>
-<td>state_of_charge</td>
-<td>1</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td>voltage</td>
-<td>2</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td>max_temperature</td>
-<td>1</td>
-</tr>
-<tr>
-<td>12</td>
 <td>267 EMMA_Gyro</td>
 <td>x</td>
 <td>2</td>
@@ -4686,7 +5036,7 @@ La nuova configurazione non deve assolutamente essere vista o eseguita come una 
 <td>2</td>
 </tr>
 <tr>
-<td>18</td>
+<td>14</td>
 <td>268 EMMA_Acc</td>
 <td>x</td>
 <td>2</td>
@@ -4704,14 +5054,26 @@ La nuova configurazione non deve assolutamente essere vista o eseguita come una 
 <td>2</td>
 </tr>
 <tr>
+<td>20</td>
+<td>264 EMMA_DisplayData</td>
+<td>state_of_charge</td>
+<td>1</td>
+</tr>
+<tr>
+<td>21</td>
+<td>-</td>
+<td>padding</td>
+<td>3</td>
+</tr>
+<tr>
 <td></td>
 <td></td>
-<td><strong>Totale: 24 B, DLC 24</strong></td>
+<td><strong>Totale: 21 B utili, DLC 24</strong></td>
 <td><strong>24</strong></td>
 </tr>
 </tbody>
 </table>
-<h5 id="emma-lenta-1-0x110-5-hz">EMMA lenta 1 – <code>0x110</code> – 5 Hz</h5>
+<h5 id="emma-lenta-1-0x110-5-hz">EMMA lenta 1 - <code>0x110</code> - 5 Hz</h5>
 <table>
 <thead>
 <tr>
@@ -4724,48 +5086,24 @@ La nuova configurazione non deve assolutamente essere vista o eseguita come una 
 <tbody>
 <tr>
 <td>0</td>
-<td>263 EMMA_BMSDiagnostics</td>
-<td>devState</td>
-<td>1</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td>ioState</td>
-<td>1</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td>protections</td>
-<td>2</td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td>padding</td>
-<td>4</td>
-</tr>
-<tr>
-<td>8</td>
 <td>258 EMMA_Voltages1</td>
 <td>module1 … module4</td>
 <td>4 × 2</td>
 </tr>
 <tr>
-<td>16</td>
+<td>8</td>
 <td>259 EMMA_Voltages2</td>
 <td>module5 … module8</td>
 <td>4 × 2</td>
 </tr>
 <tr>
-<td>24</td>
+<td>16</td>
 <td>260 EMMA_Voltages3</td>
 <td>module9 … module12</td>
 <td>4 × 2</td>
 </tr>
 <tr>
-<td>32</td>
+<td>24</td>
 <td>261 EMMA_Voltages4</td>
 <td>module13, module14</td>
 <td>2 × 2</td>
@@ -4777,26 +5115,26 @@ La nuova configurazione non deve assolutamente essere vista o eseguita come una 
 <td>2</td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td>IMDInsulationValue</td>
+<td>30</td>
+<td>262 EMMA_Temp (moduli 0-3)</td>
+<td>extTemp1_i, extTemp2_i per i = 0…3</td>
+<td>4 × 4</td>
+</tr>
+<tr>
+<td>46</td>
+<td>-</td>
+<td>padding</td>
 <td>2</td>
 </tr>
 <tr>
-<td>40</td>
-<td>262 EMMA_Temp (moduli 0–3)</td>
-<td>pcbTemp_i, extTemp1_i, extTemp2_i per i = 0…3</td>
-<td>4 × 6</td>
-</tr>
-<tr>
 <td></td>
 <td></td>
-<td><strong>Totale: 64 B, DLC 64</strong></td>
-<td><strong>64</strong></td>
+<td><strong>Totale: 46 B utili, DLC 48</strong></td>
+<td><strong>48</strong></td>
 </tr>
 </tbody>
 </table>
-<h5 id="emma-lenta-2-0x111-5-hz">EMMA lenta 2 – <code>0x111</code> – 5 Hz</h5>
+<h5 id="emma-lenta-2-0x111-5-hz">EMMA lenta 2 - <code>0x111</code> - 5 Hz</h5>
 <table>
 <thead>
 <tr>
@@ -4809,29 +5147,73 @@ La nuova configurazione non deve assolutamente essere vista o eseguita come una 
 <tbody>
 <tr>
 <td>0</td>
-<td>262 EMMA_Temp (moduli 4–13)</td>
-<td>pcbTemp_i, extTemp1_i, extTemp2_i per i = 4…13</td>
-<td>10 × 6</td>
+<td>262 EMMA_Temp (moduli 4-13)</td>
+<td>extTemp1_i, extTemp2_i per i = 4…13</td>
+<td>10 × 4</td>
 </tr>
 <tr>
-<td>60</td>
-<td>—</td>
+<td>40</td>
+<td>-</td>
 <td>padding</td>
-<td>4</td>
+<td>8</td>
 </tr>
 <tr>
 <td></td>
 <td></td>
-<td><strong>Totale: 60 B utili, DLC 64</strong></td>
-<td><strong>64</strong></td>
+<td><strong>Totale: 40 B utili, DLC 48</strong></td>
+<td><strong>48</strong></td>
 </tr>
 </tbody>
 </table>
 <p>Per le temperature l’ECU raccoglie i 14 frame multiplexati del messaggio 262, che arrivano a 70 Hz, e li invia tutti insieme ogni 200 ms. L’id di multiplexing (1 B per frame) non serve più, perché il modulo è dato dalla posizione nel frame.</p>
 <div class="highlight"><pre><span></span><code>title: Dimensioni
-dimensioni e ordine dei segnali seguono il DBC della vettura
+Dimensioni e ordine dei segnali seguono il DBC della vettura
 </code></pre></div>
-<hr />
+<h5 id="scale-dei-segnali">Scale dei segnali</h5>
+<p>I segnali viaggiano nei frame con la precisione di origine e la conversione in unità fisiche viene fatta dal software di terra, con le stesse scale per i dati della MicroSD e per quelli ricevuti via radio. Le tensioni dei moduli, per esempio, restano a 1 mV e le temperature degli inverter a 0,1 °C.</p>
+<p>I segnali che la centralina calcola in virgola mobile viaggiano nel frame <code>0x100</code> come interi a 16 bit, con queste scale:</p>
+<table>
+<thead>
+<tr>
+<th>Segnali nel frame <code>0x100</code></th>
+<th>Tipo</th>
+<th>Scala</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>velocità delle ruote, <code>mean_velocity</code></td>
+<td><code>int16_t</code></td>
+<td>0,01 m/s</td>
+</tr>
+<tr>
+<td><code>total_torque_request</code>, <code>torque_tv_*</code>, <code>torque_reduction_*</code>, <code>final_torque_target_*</code></td>
+<td><code>int16_t</code></td>
+<td>0,01 Nm</td>
+</tr>
+<tr>
+<td><code>real_yaw_rate</code></td>
+<td><code>int16_t</code></td>
+<td>0,01 deg/s</td>
+</tr>
+<tr>
+<td><code>slip_*</code> (può essere negativo)</td>
+<td><code>int16_t</code></td>
+<td>0,001</td>
+</tr>
+<tr>
+<td><code>accelerator_mapped</code></td>
+<td><code>uint16_t</code></td>
+<td>0,001</td>
+</tr>
+<tr>
+<td><code>steer</code>, <code>left_coolant_temp</code>, <code>right_coolant_temp</code></td>
+<td><code>int16_t</code></td>
+<td>0,1</td>
+</tr>
+</tbody>
+</table>
+<p>Gli altri segnali mantengono la scala del DBC. I segnali esclusi dai frame sono elencati in <em>Messaggi non inoltrati</em>.</p>
 <h5 id="riepilogo">Riepilogo</h5>
 <table>
 <thead>
@@ -4857,7 +5239,7 @@ dimensioni e ordine dei segnali seguono il DBC della vettura
 <td><code>0x101</code></td>
 <td>Inverter sinistro</td>
 <td>200 Hz</td>
-<td>46</td>
+<td>34</td>
 <td>48</td>
 <td>200</td>
 </tr>
@@ -4865,7 +5247,7 @@ dimensioni e ordine dei segnali seguono il DBC della vettura
 <td><code>0x102</code></td>
 <td>Inverter destro</td>
 <td>200 Hz</td>
-<td>46</td>
+<td>34</td>
 <td>48</td>
 <td>200</td>
 </tr>
@@ -4873,7 +5255,7 @@ dimensioni e ordine dei segnali seguono il DBC della vettura
 <td><code>0x103</code></td>
 <td>EMMA veloce</td>
 <td>200 Hz</td>
-<td>24</td>
+<td>21</td>
 <td>24</td>
 <td>200</td>
 </tr>
@@ -4881,23 +5263,23 @@ dimensioni e ordine dei segnali seguono il DBC della vettura
 <td><code>0x110</code></td>
 <td>EMMA lenta 1</td>
 <td>5 Hz</td>
-<td>64</td>
-<td>64</td>
+<td>46</td>
+<td>48</td>
 <td>5</td>
 </tr>
 <tr>
 <td><code>0x111</code></td>
 <td>EMMA lenta 2</td>
 <td>5 Hz</td>
-<td>60</td>
-<td>64</td>
+<td>40</td>
+<td>48</td>
 <td>5</td>
 </tr>
 <tr>
 <td></td>
 <td><strong>Totale</strong></td>
 <td></td>
-<td><strong>177 B a 200 Hz + 124 B a 5 Hz</strong></td>
+<td><strong>150 B a 200 Hz + 86 B a 5 Hz</strong></td>
 <td></td>
 <td><strong>810</strong></td>
 </tr>
@@ -4914,13 +5296,13 @@ dimensioni e ordine dei segnali seguono il DBC della vettura
 <ul>
 <li><strong>Triplice Modulazione:</strong> Supporto nativo per protocolli LoRa, FLRC (Fast Long Range Communication) e (G)FSK.</li>
 <li><strong>Throughput Elevato:</strong> Fino a 253 kbps in modulazione LoRa, fino a 1.3 Mbps in FLRC e 2.0 Mbps in FSK.</li>
-<li><strong>Potenza di Trasmissione:</strong> Amplificatore di potenza (PA) integrato fino a 27 dBm (500 mW), scalabile via software per rispettare il limite europeo ETSI inferiore a 10 dBm (10 mW) EIRP.</li>
+<li><strong>Potenza di Trasmissione:</strong> Amplificatore di potenza (PA) integrato fino a 27 dBm (500 mW), da scalare per rispettare il limite europeo ETSI inferiore a 10 dBm (10 mW) EIRP.</li>
 <li><strong>Sensibilità in Ricezione:</strong> Fino a -132 dBm in modalità LoRa ad alta sensibilità, garantendo un eccellente link budget.</li>
 <li><strong>Frequenza Operativa:</strong> Banda ISM 2.4 GHz, utilizzabile legalmente e senza limitazioni di Duty Cycle (sotto i 10 dBm EIRP).</li>
 <li><strong>Alimentazione:</strong> 3.3V.</li>
 <li><strong>Interfaccia di Controllo:</strong> Bus SPI ad alta velocità compatibile con i livelli logici a 3.3V del microcontrollore.</li>
 </ul>
-<p>Da questi dati risulta palese il motivo architetturale della scelta: il modulo risolve definitivamente il collo di bottiglia della banda passante. In particolare, la modulazione proprietaria <strong>FLRC</strong> offre il compromesso perfetto per il motorsport, garantendo un flusso dati massiccio unito a un forte Forward Error Correction capace di tollerare i disturbi elettromagnetici condotti generati dall'inverter (resistendo a SNR leggermente negativi).</p>
+<p>Da questi dati risulta ovvio il motivo architetturale della scelta: il modulo risolve definitivamente il collo di bottiglia della banda passante. In particolare, la modulazione proprietaria <strong>FLRC</strong> offre il compromesso perfetto per il motorsport, garantendo un flusso dati massiccio, unito a un forte Forward Error Correction, capace di tollerare i disturbi elettromagnetici condotti generati dall'inverter (resistendo a SNR leggermente negativi).</p>
 <p>L'interfaccia hardware con l'ESP32-S3 avviene tramite un bus SPI dedicato (SPI 2). Per la gestione ottimale dell'energia e del flusso radio, il microcontrollore pilota direttamente i pin <code>RXEN</code> e <code>TXEN</code> del modulo, commutando l'antenna e l'amplificatore interno con tempistiche precise dettate dai task del sistema operativo.</p>
 <p><strong>Consumi</strong></p>
 <table>
@@ -4951,11 +5333,11 @@ dimensioni e ordine dei segnali seguono il DBC della vettura
 </table>
 <p><img alt="lora_footprint.png" src="../lora_footprint.png" /></p>
 <h3 id="esp32-s3-wroom-1u-n8r2"><strong>ESP32-S3-WROOM-1U</strong> (N8R2)</h3>
-<p>Come microcontrollore è stato scelto un ESP32-S3-WROOM-1U nella sua versione da 8MB di flash e 2MB di PSRAM. La dicitura 1U sta ad intendere che non è presente l'antenna sulla PCB del modulo, ma un connettore per antenna esterna. Sia questo modulo che il modulo LoRa presentano la stessa soluzione per antenna esterna per il semplice fatto che un body costruito in materiale composito, soprattutto fibra di carbonio, essendo conduttivo potrebbe totalmente o parzialmente bloccare le emissioni elettromagnetiche. L'antenna esterna permette un superiore guadagno essendo in linea d'aria con il ricevitore.</p>
+<p>Come microcontrollore è stato scelto un ESP32-S3-WROOM-1U nella sua versione da 8MB di flash e 2MB di PSRAM. La dicitura 1U sta ad intendere che non è presente l'antenna sulla PCB del modulo, ma un connettore per antenna esterna. Sia questo modulo che il modulo LoRa presentano la stessa soluzione per antenna esterna per il semplice fatto che un body, costruito in materiale composito, soprattutto fibra di carbonio, essendo conduttivo potrebbe totalmente o parzialmente bloccare le emissioni elettromagnetiche. L'antenna esterna permette un superiore guadagno essendo in linea d'aria con il ricevitore.</p>
 <p>Sebbene la telemetria a lungo raggio sia affidata al modulo LoRa, l'antenna dell'ESP32-S3 sblocca le funzionalità radio native del chip con Wi-Fi 4 a 2.4 GHz e Bluetooth 5.0 Low Energy. Questa scelta architetturale apre a due scenari fondamentali per l'operatività in pista:</p>
 <ul>
 <li>
-<p><strong>Scaricamento dati e OTA:</strong> Il Wi-Fi permette di scaricare i log pesanti ad alta velocità quando la vettura rientra ai box, o di eseguire aggiornamenti firmware OTA senza dover smontare la scocca per accedere fisicamente alla porta USB della centralina.</p>
+<p><strong>Scaricamento dati e OTA:</strong> Il Wi-Fi permette di scaricare i log pesanti ad alta velocità quando la vettura rientra ai box o di eseguire aggiornamenti firmware OTA senza dover smontare la scocca per accedere fisicamente alla porta USB della centralina.</p>
 </li>
 <li>
 <p><strong>Diagnostica rapida:</strong> Il Bluetooth LE può essere utilizzato per connettere rapidamente un tablet o uno smartphone per visualizzare lo stato della vettura, gli errori o i valori dei sensori durante le fasi di ispezione o di setup pre gara.</p>
@@ -4964,7 +5346,7 @@ dimensioni e ordine dei segnali seguono il DBC della vettura
 <p><strong>Matrice GPIO e Flessibilità di Routing</strong></p>
 <p>Un fattore decisivo nella scelta della famiglia ESP32-S3 è l'avanzata matrice GPIO. A differenza dei microcontrollori tradizionali dove le periferiche hardware sono legate a pin fissi, l'ESP32-S3 permette di instradare quasi ogni segnale digitale (SPI, UART, I2C, PWM) su qualsiasi pin libero. Questa caratteristica ha semplificato drasticamente lo sbroglio (routing) del PCB: ha permesso di sbrogliare le piste del bus SPI verso la MicroSD e le linee di comunicazione verso il modulo LoRa in modo diretto e parallelo, riducendo al minimo l'uso di via passanti e migliorando l'integrità dei segnali.</p>
 <p><img alt="ESP32_pin_layout.png" src="../ESP32_pin_layout.png" width="300" /><img alt="ESP_pinout.png" src="../ESP_pinout.png" width="350" /></p>
-<p>Le immagini sopra mostrano il layout fisico del modulo ESP32-S3 e la corrente configurazione di pinout scelta per ottimizzare lo sbroglio in fase di progettazione della PCB.</p>
+<p><em>Le immagini sopra mostrano il layout fisico del modulo ESP32-S3 e la corrente configurazione di pinout scelta per ottimizzare lo sbroglio in fase di progettazione della PCB.</em></p>
 <p><strong>Consumi</strong></p>
 <p>A livello energetico, l'ESP32-S3 richiede una gestione termica adeguata implementata tramite pad termico e vie di dissipazione sul PCB. I consumi variano in base allo stato:</p>
 <ul>
@@ -4973,7 +5355,7 @@ dimensioni e ordine dei segnali seguono il DBC della vettura
 <li><strong>Picco di trasmissione Wi-Fi:</strong> Fino a ~350 mA</li>
 </ul>
 <h3 id="linee-di-comunicazione">Linee di comunicazione</h3>
-<p>Per mantenere le comunicazioni pulite tra il microcontrollore e le periferiche evitando di aggiungere complessità software per l'arbitraggio è stato deciso di utilizzare una linea diversa per ognuno:</p>
+<p>Per mantenere le comunicazioni pulite tra il microcontrollore e le periferiche, evitando di aggiungere complessità software per l'arbitraggio, è stato deciso di utilizzare una linea diversa per ognuno:</p>
 <ul>
 <li>il modulo di comunicazione LoRa sulla SPI2</li>
 <li>il modulo SD può essere cablato sulla periferica <strong>SDMMC</strong>, specificatamente progettata per comunicare con le MicroSD</li>
@@ -4984,7 +5366,7 @@ dimensioni e ordine dei segnali seguono il DBC della vettura
 <p>L'utilizzo di questo componente implica una linea SPI dedicata.</p>
 <p>Data l'enorme mole di messaggi da processare è opportuno utilizzare la FIFO del controllore per la lettura, evitando così di frammentare le operazioni di spostamento dei dati e l'elaborazione. Utilizzando questa tecnica si risparmiano anche risorse sulla linea SPI, perché non si effettuano molte operazioni, ma solo alcune transazioni con più dati al loro interno.</p>
 <h3 id="adp3339-ldo-regulator">ADP3339 LDO Regulator</h3>
-<p>Il regolatore di tensione è una parte importantissima del progetto, perché mette insieme considerazioni riguardanti l'ambiente di funzionamento e le necessità degli altri componenti sulla scheda. In primo luogo bisogna considerare le emissioni EMI della scheda che monta non una ma ben due antenne ad alte prestazioni su frequenze diverse: l'ESP32 genera un segnale wifi e un segnale bluetooth che hanno il potenziale per generare dei disturbi indotti nelle piste del resto della scheda, aggiungendosi anche al disturbo emesso dall'inverter e dal chip LoRa.
+<p>Il regolatore di tensione è una parte importantissima del progetto, perché mette insieme considerazioni riguardanti l'ambiente di funzionamento e le necessità degli altri componenti sulla scheda. In primo luogo bisogna considerare le emissioni EMI della scheda, che monta non una ma ben due antenne ad alte prestazioni su frequenze diverse: l'ESP32 genera un segnale wifi e un segnale bluetooth che hanno il potenziale per generare dei disturbi indotti nelle piste del resto della scheda, aggiungendosi anche al disturbo emesso dall'inverter e dal chip LoRa.
 La scelta è ricaduta su un regolatore lineare LDO perché non aggiunge ulteriori disturbi alle alimentazioni rispetto ad un regolatore DC-DC switching e, con qualche accortezza, può non essere un problema dal punto di vista termico.</p>
 <p>La corrente di picco del ADP3339 raggiunge 1.5A, il che lascia un margine comodo per l'alimentazione di ESP32, transceiver CAN e MicroSD. Inoltre l'architettura Low Dropout dell'ADP3339 garantisce la stabilizzazione a 3.3V anche se la tensione di ingresso a 5V dovesse subire fluttuazioni o cali dovuti a picchi di assorbimento su altre schede collegate allo stesso cablaggio della vettura, assicurando la continuità della telemetria in ogni condizione di gara.</p>
 <h2 id="schematico-e-pcb">Schematico e PCB</h2>
@@ -5060,11 +5442,11 @@ La scelta è ricaduta su un regolatore lineare LDO perché non aggiunge ulterior
 <p><img alt="power_stage_schematic.png" src="../power_stage_schematic.png" /></p>
 <p>Il power stage è diviso in due blocchi concettuali, le protezioni per sovratensioni e inversioni di polarità e il regolatore LDO.</p>
 <p>Analizzando il primo blocco si può notare che l'inversione di polarità è stata gestita attraverso il diodo schottky D5 che è stato dimensionato per sopportare la somma delle correnti dei singoli moduli, lasciando ovviamente un ampio margine. Non serve essere precisi con le correnti, conviene abbondare perché si rischierebbe di bruciare il diodo se si eccedono le sue specifiche, inoltre serve solo come protezione verso le inversioni di polarità, non è fatto per diventare un e-fuse.</p>
-<p>Il secondo componente importante è il diodo TVS (Transient Voltage Suppressor) bidirezionale D6, che serve per sopprimere i transienti(picchi momentanei) di tensione indotti nell'alimentazione dai disturbi. Il TVS è dimensionato per rimanere inattivo alla tensione nominale, ma interviene rapidamente scaricando a massa i picchi prima che possano friggere il regolatore o, peggio, danneggiare il modulo LoRa (che ha un limite operativo massimo di 3.3V continuativi).</p>
+<p>Il secondo componente importante è il diodo TVS (Transient Voltage Suppressor) bidirezionale D6, che serve per sopprimere i transienti (picchi momentanei) di tensione indotti nell'alimentazione dai disturbi. Il TVS è dimensionato per rimanere inattivo alla tensione nominale, ma interviene rapidamente scaricando a massa i picchi prima che possano friggere il regolatore o, peggio, danneggiare il modulo LoRa (che ha un limite operativo massimo di 3.3V continuativi).</p>
 <p>Nel secondo blocco è presente il regolatore che abbassa la tensione dai 5V ai 3V3. La peculiarità di questo regolatore è che la tensione fissa di uscita evita l'aggiunta del partitore di tensione tra l'uscita e il pin di regolazione. Il datasheet indica che per mantenere la tensione in uscita stabile è necessario mettere due condensatori da 1<span class="arithmatex">\(\mu F\)</span> in ingresso e in uscita. In questo caso sono stati messi da 10 <span class="arithmatex">\(\mathrm{\mu F}\)</span> perché in un ambiente rumoroso come il nostro è meglio non rischiare.</p>
 <p>Gli ultimi componenti sono i LED di stato, che indicano l'accensione del power stage e dell'alimentazione principale.</p>
 <p><img alt="power_stage_layout.png" src="../power_stage_layout.png" width="400" /></p>
-<p>L'immagine sopra mostra il layout implementato per il regolatore. Tutto il power stage è stato posizionato sul layer inferiore della scheda per risparmiare spazio e per ottimizzare la dissipazione termica.</p>
+<p><em>L'immagine sopra mostra il layout implementato per il regolatore. Tutto il power stage è stato posizionato sul layer inferiore della scheda per risparmiare spazio e per ottimizzare la dissipazione termica.</em></p>
 <p>L'alimentazione a 5V arriva dal connettore nella parte inferiore e viene instradata attraverso piste da 0.8mm, passando prima attraverso i componenti D5 e D6 per le protezioni, per poi immettersi nei pin di ingresso del regolatore.</p>
 <p><strong>Gestione Termica e Piani di Rame</strong></p>
 <p>Poiché l'ADP3339 è un regolatore lineare, l'abbassamento di tensione da 5V a 3.3V comporta una dissipazione di energia sotto forma di calore, proporzionale alla corrente assorbita. Per smaltire questo carico termico senza l'ausilio di dissipatori meccanici esterni, il layout sfrutta attivamente i piani di rame del PCB. I pin di massa del regolatore e dei condensatori di filtro sono ancorati a un poligono di rame dedicato. Questo piano superficiale agisce da primo dissipatore, allontanando rapidamente il calore dal package del componente.</p>
@@ -5081,7 +5463,7 @@ La scelta è ricaduta su un regolatore lineare LDO perché non aggiunge ulterior
 <h3 id="linea-can">Linea CAN</h3>
 <p><img alt="can_schematic.png" src="../can_schematic.png" /></p>
 <p>A protezione del controller contro i forti disturbi elettromagnetici dell'inverter, la linea fisica è stata equipaggiata con un array di diodi TVS U3 e un Common Mode Choke L3 con footprint standardizzato, permettendo di testare dinamicamente induttanze diverse. </p>
-<p>Sulla linea 3V3 è stato anche inserito un condensatore di decoupling, che permette di assorbire sbalzi di corrente e alcuni disturbi. L'ultimo elemento importante per far funzionare la linea CAN sono le resistenze di terminazione da 120 ohm, che vengono inserite sulla linea differenziale.</p>
+<p>Sulla linea 3V3 è stato anche inserito un condensatore di decoupling, che permette di assorbire sbalzi di corrente e alcuni disturbi. L'ultimo elemento importante per far funzionare la linea CAN sono le resistenze di terminazione da 120 Ohm, che vengono inserite sulla linea differenziale.</p>
 <p>Il componente più sensibile in questo design è indubbiamente il quarzo U7 che genera il clock a 40 MHz richiesto dal CAN FD. Ci sono due parametri che bisogna controllare per scegliere un quarzo ideale:</p>
 <ul>
 <li>La deriva di frequenza deve essere inferiore a 20ppm considerando anche la variazione di deriva nell'arco del tempo</li>
@@ -5097,8 +5479,8 @@ La scelta è ricaduta su un regolatore lineare LDO perché non aggiunge ulterior
 <p>L'integrazione di un trasmettitore da 500mW max (E28-2G4M27SX) direttamente su un circuito compatto pone sfide severe in termini di integrità del segnale e immunità ai disturbi. Un segnale RF ad alta potenza può facilmente accoppiarsi con le piste vicine, corrompendo i dati del bus SPI o inducendo reset anomali nel microcontrollore. Per evitare questo scenario, il layout del modulo LoRa è stato progettato attorno a tre strategie chiave:</p>
 <ul>
 <li><strong>Schermatura RF e Stitching</strong>: Il modulo integrato LoRa ha al di sopra una schermatura metallica che impedisce l'uscita di radiofrequenze se non dall'antenna. Per riprodurre un effetto simile, sotto il modulo è stato introdotto un piano continuo di rame sul primo layer, collegato al piano di massa da un array di via. Questa struttura crea una vera e propria gabbia di Faraday che intrappola al suo interno tutti i segnali che vengono generati dal modulo.</li>
-<li><strong>Keepout zone</strong>: Direttamente sotto il connettore dell'antenna è stata instaurata una keepout zone, che impedisce il piazzamento di aree di rame, componenti e piste direttamente sotto la stessa. Se si inserisce un piano di rame, le onde elettromagnetiche si ripiegano direttamente verso GND, il che oltre a generare riflessioni rischia di indebolire il segnale.</li>
-<li><strong>Power Delivery</strong>: il modulo LoRa è alimentato direttamente dal piano di rame a 3.3V. Tuttavia, trasmettere pacchetti a 500mW richiede picchi di assorbimento transitori molto rapidi, fino a 580mA. Per evitare che l'induttanza parassita delle piste rallentasse l'erogazione di corrente causando cali di tensione, il condensatore di bulk primario C2 è stato posizionato fisicamente a ridosso del pin VCC del modulo. Questo condensatore funge da riserva di energia locale, garantendo la massima potenza senza stressare il cablaggio generale. Il dimensionamento delle correnti è stato studiato nel caso peggiore, nell'effettivo utilizzo del modulo verranno utilizzate sicuramente potenze inferiori.</li>
+<li><strong>Keepout zone</strong>: Direttamente sotto il connettore dell'antenna è stata instaurata una keepout zone, che impedisce il piazzamento di aree di rame, componenti e piste direttamente sotto la stessa. Se si inserisce un piano di rame, le onde elettromagnetiche si ripiegano direttamente verso GND, il che, oltre a generare riflessioni, rischia di indebolire il segnale.</li>
+<li><strong>Power Delivery</strong>: il modulo LoRa è alimentato direttamente dal piano di rame a 3.3V. Tuttavia, trasmettere pacchetti a 500mW richiede picchi di assorbimento transitori molto rapidi, fino a 580mA. Per evitare che l'induttanza parassita delle piste rallentasse l'erogazione di corrente causando cali di tensione, il condensatore di bulk primario C2 è stato posizionato fisicamente a ridosso del pin VCC del modulo. Questo condensatore funge da riserva di energia locale, garantendo la massima potenza senza stressare il cablaggio generale. Il dimensionamento delle correnti è stato studiato nel caso peggiore; nell'effettivo utilizzo del modulo verranno utilizzate sicuramente potenze inferiori.</li>
 </ul>
 <p>Le due piste a sinistra sono i due segnali <code>LORA_TXEN</code> e <code>LORA_RXEN</code>, che servono a settare la modalità dell'antenna in trasmissione e ricezione. Affinché questi comandi arrivino in modo perfettamente sincrono, è stata applicata la tecnica del length tuning (ricciolo a serpentina sulla pista sotto) per equalizzarne la lunghezza e annullare le differenze di tempo di propagazione. Infine, le connessioni nella parte inferiore costituiscono il bus SPI ad alta velocità, instradato in modo compatto e diretto per trasportare i comandi e i dati tra il modulo LoRa e il microcontrollore.</p>
 <h3 id="microcontrollore">Microcontrollore</h3>
@@ -5111,7 +5493,7 @@ La scelta è ricaduta su un regolatore lineare LDO perché non aggiunge ulterior
 <p>A livello meccanico, il socket per la MicroSD è stato collocato strategicamente lungo il perimetro esterno del PCB. Questa scelta non risponde solo a criteri di sbroglio, ma è una precisa esigenza di usabilità in pista: permette l'estrazione rapida della scheda senza dover smontare la centralina. In questo modo è possibile scaricare fisicamente i log della telemetria sul PC qualora lo scaricamento OTA tramite Wi-Fi non fosse utilizzabile.</p>
 <h3 id="rtc">RTC</h3>
 <p><img alt="rtc_schematic.png" src="../rtc_schematic.png" width="350" /><img alt="rtc_layout.png" src="../rtc_layout.png" width="300" /></p>
-<p>È stato deciso di inserire anche un real time clock per essere in grado di assegnare un timestamp ai pacchetti di telemetria. La particolarità è che si rende necessaria una batteria a bottone aggiuntiva per alimentarlo a macchina spenta</p>
+<p>È stato deciso di inserire anche un real time clock per conoscere la data di inizio di ogni sessione, a cui si riferiscono i timestamp dei pacchetti di telemetria (vedi <em>Intestazione comune</em>). La particolarità è che si rende necessaria una batteria a bottone aggiuntiva per alimentarlo a macchina spenta</p>
 <h2 id="algoritmo-adr">Algoritmo ADR</h2>
 <p>L'adozione del modulo E28-2G4M27SX permette di superare il limite della larghezza di banda. Per fare in modo di avere sempre il maggior data rate possibile in qualsiasi condizione, è possibile operare su tre parametri fondamentali della rete:</p>
 <ul>
@@ -5124,7 +5506,7 @@ La scelta è ricaduta su un regolatore lineare LDO perché non aggiunge ulterior
 <h4 id="quadro-normativo">Quadro normativo</h4>
 <ul>
 <li><strong>Direttiva 2014/53/UE (RED, Radio Equipment Directive)</strong>: stabilisce i requisiti essenziali che ogni apparato radio deve soddisfare per essere messo in servizio nell'Unione Europea.</li>
-<li><strong>ETSI EN 300 328 V2.2.2 (2019-07)</strong>, <em>Wideband transmission systems; Data transmission equipment operating in the 2,4 GHz band; Harmonised Standard for access to radio spectrum</em>: è la norma armonizzata per la trasmissione dati nella banda 2400–2483,5 MHz (clausola 1). Rispettarla dà presunzione di conformità ai requisiti della RED (allegato A), ed è quindi il riferimento tecnico del progetto.</li>
+<li><strong>ETSI EN 300 328 V2.2.2 (2019-07)</strong>, <em>Wideband transmission systems; Data transmission equipment operating in the 2,4 GHz band; Harmonised Standard for access to radio spectrum</em>: è la norma armonizzata per la trasmissione dati nella banda 2400-2483,5 MHz (clausola 1). Rispettarla dà presunzione di conformità ai requisiti della RED (allegato A), ed è quindi il riferimento tecnico del progetto.</li>
 </ul>
 <p>La norma distingue tra apparati a salto di frequenza (FHSS) e apparati a frequenza fissa (non-FHSS, clausola 4.3.2). Il sistema descritto usa un canale fisso e rientra quindi nel secondo caso.</p>
 <h4 id="potenza-e-densita-spettrale">Potenza e densità spettrale</h4>
@@ -5158,7 +5540,7 @@ This requirement does not apply to non-adaptive non-FHSS equipment or adaptive n
 <p>Adaptive non-FHSS equipment shall implement either of the mechanisms provided in clause 4.3.2.6.2 or clause 4.3.2.6.3.</p>
 <p>Adaptive non-FHSS equipment is allowed to switch dynamically between different adaptive modes.</p>
 </blockquote>
-<p>Un apparato sotto questa soglia può quindi trasmettere in modo continuo, su canale fisso e senza LBT. La soglia è <em>strettamente minore</em> di 10 dBm: l'EIRP di progetto viene fissata a 9 dBm, lasciando 1 dB di margine per le tolleranze del modulo. Le ipotesi formulate per la potenza di trasmissioni devono essere verificate a banco con dei test specifici.</p>
+<p>Un apparato sotto questa soglia può quindi trasmettere in modo continuo, su canale fisso e senza LBT. La soglia è <em>strettamente minore</em> di 10 dBm: l'EIRP di progetto viene fissata a 9 dBm, lasciando 1 dB di margine per le tolleranze del modulo. Le ipotesi formulate per la potenza di trasmissione devono essere verificate a banco con dei test specifici.</p>
 <p>Lo stesso livello di potenza determina la categoria del ricevitore: un apparato con EIRP massima tra 0 e 10 dBm appartiene alla <strong>categoria 2</strong> (clausola 4.2.3.2.2, pag. 16), per la quale la norma fissa i requisiti di resistenza ai segnali forti fuori canale (receiver blocking, clausola 4.3.2.11).</p>
 <h4 id="opzioni-valutate">Opzioni valutate</h4>
 <table>
@@ -5179,13 +5561,13 @@ This requirement does not apply to non-adaptive non-FHSS equipment or adaptive n
 </tr>
 <tr>
 <td><strong>B.</strong> Canale fisso, non adattivo</td>
-<td>10–20 dBm</td>
+<td>10-20 dBm</td>
 <td>Tx-sequence ≤ 10 ms, Tx-gap ≥ Tx-sequence (minimo 3,5 ms) (4.3.2.4.3); MU ≤ 10% (4.3.2.5.3)</td>
 <td>A 20 dBm il duty cycle massimo è del 10%: incompatibile con la telemetria</td>
 </tr>
 <tr>
 <td><strong>C.</strong> Canale fisso, LBT</td>
-<td>10–20 dBm</td>
+<td>10-20 dBm</td>
 <td>Verifica del canale prima di ogni trasmissione, durata delle trasmissioni limitata (4.3.2.6.3)</td>
 <td>Guadagno di potenza, ma con il Wi-Fi in pista il canale risulterebbe spesso occupato</td>
 </tr>
@@ -5199,7 +5581,124 @@ This requirement does not apply to non-adaptive non-FHSS equipment or adaptive n
 </table>
 <p>L'obiettivo è avere un sistema utilizzabile nella stagione corrente, quindi il tempo di sviluppo hardware e software pesa sulla scelta. Un FHSS adattivo con LBT richiederebbe almeno due mesi aggiuntivi di sviluppo e test. Per la prima versione si adotta quindi l'opzione A, con <strong>EIRP di 9 dBm, canale fisso e nessun LBT</strong>, e tutti i calcoli seguenti fanno riferimento a questo valore. Il passaggio all'opzione D resta un possibile sviluppo futuro, con un guadagno fino a 11 dB sul link budget.</p>
 <h4 id="conseguenze-sullhardware">Conseguenze sull'hardware</h4>
-<p>Con un'antenna da 5 dBi e 1 dB di perdita nel cavo, un'EIRP di 9 dBm corrisponde a 5 dBm in uscita dal modulo. Il modulo E28-2G4M27SX integra però un amplificatore da circa 27 dB dopo l'SX1280, la cui potenza minima programmabile è −18 dBm: la potenza minima in uscita dal modulo risulta quindi vicina ai 9 dBm. Per rispettare il limite va misurata la potenza effettiva al minimo e, se necessario, va inserito un attenuatore sulla linea d'antenna o usata un'antenna con guadagno inferiore. (È anche possibile considerare perdite ulteriori per un connettore aggiuntivo nel caso in cui venga deciso di utilizzare un packaging metallico)</p>
+<p>Con un'antenna da 5 dBi e 1 dB di perdita nel cavo, un'EIRP di 9 dBm corrisponde a 5 dBm in uscita dal modulo. Il modulo E28-2G4M27SX integra però un amplificatore da circa 27 dB dopo l'SX1280, la cui potenza minima programmabile è -18 dBm: la potenza minima in uscita dal modulo risulta quindi vicina ai 9 dBm. Per rispettare il limite va misurata la potenza effettiva al minimo e, se necessario, va inserito un attenuatore sulla linea d'antenna o usata un'antenna con guadagno inferiore. (È anche possibile considerare perdite ulteriori per un connettore aggiuntivo nel caso in cui venga deciso di utilizzare un packaging metallico)</p>
+<h4 id="scelta-del-canale">Scelta del canale</h4>
+<p>La scelta della frequenza di trasmissione può impattare le prestazioni della comunicazione in un modo fondamentale: se il canale coincide con quello di una rete Wi-Fi, le sue raffiche si sovrappongono ai pacchetti di telemetria e il PER aumenta.</p>
+<p>La banda ISM si estende da 2,400 a 2,4835 GHz senza fasce protette, quindi si potrebbe pensare che la scelta di una frequenza si presenti come arbitraria, ma in realtà non è così. Per capire quali bande di frequenze siano teoricamente le più libere è necessario analizzare quali tecnologie sono previste all'interno di tutta la banda ISM. Le bande più libere possono essere utilizzate come prioritarie nel momento della scelta della frequenza centrale.</p>
+<p>All'interno di questa fascia di frequenze sono compresi i canali standard del Wi-Fi (1-13) larghi 20 MHz e distanti 5 MHz. Inoltre il Bluetooth lavora simultaneamente sulle medesime frequenze (2,402-2,480 GHz). La divisione si presenta in questo modo:</p>
+<table>
+<thead>
+<tr>
+<th>Canale</th>
+<th>Frequenza centrale (MHz)</th>
+<th>Occupazione (MHz)</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>-</td>
+<td>-</td>
+<td>2400 - 2402</td>
+<td>Non consigliato</td>
+</tr>
+<tr>
+<td>1</td>
+<td>2412</td>
+<td>2402 - 2422</td>
+<td>Consigliato (non sovrapposto)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2417</td>
+<td>2407 - 2427</td>
+<td>Sovrapposto</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2422</td>
+<td>2412 - 2432</td>
+<td>Sovrapposto</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2427</td>
+<td>2417 - 2437</td>
+<td>Sovrapposto</td>
+</tr>
+<tr>
+<td>5</td>
+<td>2432</td>
+<td>2422 - 2442</td>
+<td>Sovrapposto</td>
+</tr>
+<tr>
+<td>6</td>
+<td>2437</td>
+<td>2427 - 2447</td>
+<td>Consigliato (non sovrapposto)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>2442</td>
+<td>2432 - 2452</td>
+<td>Sovrapposto</td>
+</tr>
+<tr>
+<td>8</td>
+<td>2447</td>
+<td>2437 - 2457</td>
+<td>Sovrapposto</td>
+</tr>
+<tr>
+<td>9</td>
+<td>2452</td>
+<td>2442 - 2462</td>
+<td>Sovrapposto</td>
+</tr>
+<tr>
+<td>10</td>
+<td>2457</td>
+<td>2447 - 2467</td>
+<td>Sovrapposto</td>
+</tr>
+<tr>
+<td>11</td>
+<td>2462</td>
+<td>2452 - 2472</td>
+<td>Consigliato (non sovrapposto)</td>
+</tr>
+<tr>
+<td>12</td>
+<td>2467</td>
+<td>2457 - 2477</td>
+<td>Consentito in Europa</td>
+</tr>
+<tr>
+<td>13</td>
+<td>2472</td>
+<td>2462 - 2482</td>
+<td>Consentito in Europa</td>
+</tr>
+<tr>
+<td>-</td>
+<td>-</td>
+<td>2482 - 2483,5</td>
+<td>Non consigliato</td>
+</tr>
+</tbody>
+</table>
+<p>Sebbene lo standard IEEE 802.11 definisca fino a 13 canali in ambito europeo, la spaziatura di 5 MHz nominali a fronte di una larghezza di banda di 20 MHz comporta una parziale sovrapposizione tra canali adiacenti. Per evitare l'interferenza da canale adiacente, i sistemi di gestione radio aziendali e la maggior parte degli access point vengono configurati esclusivamente sui tre canali ortogonali <strong>1, 6 e 11</strong>; un'analisi del 2012 basata sui dati WiGLE indica infatti che circa due terzi (67,5%) delle reti Wi-Fi rilevate operano su questa triade.</p>
+<p>Gli estremi della banda ISM (2400-2402 MHz e 2482-2483,5 MHz) non offrono un margine sufficiente per allocare segnali con larghezza di banda fino a 2,4 MHz (come GFSK) senza rischiare di violare i limiti normativi sulle emissioni fuori banda. Le frequenze operative più vantaggiose (vedi figura) corrispondono quindi agli interstizi da 5 MHz nominali compresi tra i canali Wi-Fi principali, centrati a 2424 MHz (tra i canali 1 e 6) e 2449,5 MHz (tra i canali 6 e 11), a cui si aggiunge la porzione superiore intorno a 2476 MHz in assenza di reti attive sui canali 12 e 13. Eventuali forni a microonde nel paddock emettono intorno a 2450-2460 MHz, ma data la distanza è improbabile che disturbino.</p>
+<p>Per quanto riguarda il Bluetooth, operando tramite Adaptive Frequency Hopping (AFH) sull'intero spettro a 2,4 GHz, non è possibile evitarlo tramite una selezione statica della frequenza, eccetto per i canali 37, 38 e 39 di advertising. Si noti che il canale 38 ha centro di banda a 2426 MHz; per questo il primo candidato è posto a 2424 MHz anziché al centro dell'interstizio (2424,5 MHz). La presenza del Bluetooth si traduce tuttavia in interferenze impulsive di breve durata anziché in un'occupazione continua del canale.</p>
+<p><img alt="allocazione_spettrale.png" src="../allocazione_spettrale.png" /></p>
+<p><em>Allocazione della banda a 2,4 GHz; larghezze in scala, forme dei segnali indicative</em></p>
+<p>Le zone individuate sono libere solo in teoria: l'occupazione reale dipende dalle reti presenti sul posto e va misurata con una scansione della banda ISM (da effettuare ogni volta che si inizia una sessione di lavoro importante).</p>
+<p>La scansione viene effettuata utilizzando la funzione <code>GetRssiInst()</code>, messa a disposizione dal modulo, a intervalli di 1 MHz e ripetuta per qualche minuto. Durante la scansione si salvano la media, il 90° percentile e la percentuale di tempo sopra la soglia minima di -90 dBm. Si utilizza la larghezza di banda di 2,4 MHz perché è la più larga tra i modi previsti, quindi la più esposta alle interferenze. La scelta ricade sul candidato con la più bassa percentuale di tempo sopra la soglia. A parità di condizioni si preferisce quello più lontano dalle bande di advertising del Bluetooth.</p>
+<p>La soglia è legata al fondo di rumore del ricevitore nella banda di 2,4 MHz, con NF = 11 dB:</p>
+<div class="arithmatex">\[N_{floor} = -174 + 10\log_{10}{(2{,}4\cdot10^6)}+11 \approx -99\text{ dBm}\]</div>
+<p>Un disturbo 9 dB sopra il fondo peggiora la sensibilità di circa 9,5 dB, un degrado non più trascurabile rispetto al margine del link; la percentuale di tempo sopra soglia distingue poi un disturbo occasionale da un canale occupato (vedi <em>Rumore aggiuntivo</em>).</p>
+<p>Il canale si imposta prima della sessione, da file su SD a bordo e via USB sulla ground station, e non cambia durante l'uso (vincolo V2). Un cambio via radio sarebbe possibile, ma richiederebbe lo stesso meccanismo di conferma del cambio modo (vedi <em>Cambio modo e sincronizzazione</em>) più un canale di ripiego noto a entrambe le schede: una complessità non giustificata. </p>
 <h3 id="parametri-fondamentali">Parametri fondamentali</h3>
 <p>È necessario acquisire due metriche fondamentali: il <strong>Margine di Link (LM)</strong> e il <strong>Packet Error Rate (PER)</strong>.</p>
 <p>Il mattone base per la scelta del modem e per la transizione tra le diverse modulazioni è la comprensione della distanza tra le prestazioni hardware e il limite teorico della fisica delle telecomunicazioni. In particolare il teorema di Shannon descrive la capacità teorica di canale mettendo in relazione SNR (Signal to Noise Ratio) e larghezza di banda.</p>
@@ -5236,27 +5735,27 @@ PL_{FS}(d) = 20\log_{10} d + 20\log_{10} f - 147.55 \overset{f = 2.44 \mathrm{GH
 <tr>
 <td>50 m</td>
 <td>74,2 dB</td>
-<td>−61,2 dBm</td>
+<td>-61,2 dBm</td>
 </tr>
 <tr>
 <td>100 m</td>
 <td>80,2 dB</td>
-<td>−67,2 dBm</td>
+<td>-67,2 dBm</td>
 </tr>
 <tr>
 <td>200 m</td>
 <td>86,2 dB</td>
-<td>−73,2 dBm</td>
+<td>-73,2 dBm</td>
 </tr>
 <tr>
 <td>500 m</td>
 <td>94,2 dB</td>
-<td>−81,2 dBm</td>
+<td>-81,2 dBm</td>
 </tr>
 <tr>
 <td>1000 m</td>
 <td>100,2 dB</td>
-<td>−87,2 dBm</td>
+<td>-87,2 dBm</td>
 </tr>
 </tbody>
 </table>
@@ -5268,7 +5767,7 @@ PL_{FS}(d) = 20\log_{10} d + 20\log_{10} f - 147.55 \overset{f = 2.44 \mathrm{GH
 </ul>
 <p>L’ADR insegue solo le variazioni lente con l'obiettivo di mitigarle; quelle veloci le assorbono il FEC e la tolleranza a qualche pacchetto perso.</p>
 <h4 id="modello-di-shadowing">Modello di shadowing</h4>
-<p>Lo shadowing si modella come una variabile log-normale, cioè gaussiana in dB, con media nulla e deviazione standard <span class="arithmatex">\(\sigma_{SF}\)</span>. I valori si ricavano dal modello di canale 3GPP TR 38.901 [1], scenario UMi – Street Canyon: è il più vicino a un circuito, con trasmettitore e ricevitore bassi e ostacoli come muretti, box e tribune.</p>
+<p>Lo shadowing si modella come una variabile log-normale, cioè gaussiana in dB, con media nulla e deviazione standard <span class="arithmatex">\(\sigma_{SF}\)</span>. I valori si ricavano dal modello di canale 3GPP TR 38.901 [1], scenario UMi - Street Canyon: è il più vicino a un circuito, con trasmettitore e ricevitore bassi e ostacoli come muretti, box e tribune.</p>
 <table>
 <thead>
 <tr>
@@ -5309,14 +5808,14 @@ PL_{FS}(d) = 20\log_{10} d + 20\log_{10} f - 147.55 \overset{f = 2.44 \mathrm{GH
 <h4 id="fading-veloce">Fading veloce</h4>
 <p>Il fading veloce si ha in assenza di visibilità diretta con la ricevente e segue la distribuzione di Rayleigh.</p>
 <div class="arithmatex">\[P_{fade}(F) = 1 - e^{-10^{-F/10}} \approx 10^{-F/10}\]</div>
-<p>Nel caso peggiore: l'1% del tempo sotto la media di 20 dB, il 10% sotto di 10 dB. Questi buchi durano frazioni di lunghezza d'onda (12 cm a 2,4 GHz), cioè millisecondi a 70 km/h: l'ADR è troppo lento per inseguirli. Li assorbono la correzione d'errore, la ripetizione e la tolleranza a qualche pacchetto perso. L'ADR deve seguire solo le variazioni lente: shadowing e rumore.</p>
+<p>==🟠 Mettere un grafico per i casi peggiori ==Nel caso peggiore: l'1% del tempo sotto la media di 20 dB, il 10% sotto di 10 dB. Questi buchi durano frazioni di lunghezza d'onda (12 cm a 2,4 GHz), cioè millisecondi a 70 km/h: l'ADR è troppo lento per inseguirli. Li assorbono la correzione d'errore, la ripetizione e la tolleranza a qualche pacchetto perso. L'ADR deve seguire solo le variazioni lente: shadowing e rumore.</p>
 <h3 id="rumore-e-sensibilita">Rumore e sensibilità</h3>
-<p>Il link budget dice quanta potenza arriva al ricevitore, ma non basta a capire se un pacchetto verrà ricevuto correttamente. Un ricevitore non riconosce un segnale dalla sua potenza assoluta, ma da quanto emerge dal rumore che lo accompagna. Lo stesso segnale a −90 dBm può arrivare senza errori in un canale pulito e perdersi del tutto vicino a un access point Wi-Fi o a un inverter sotto carico.</p>
+<p>Il link budget dice quanta potenza arriva al ricevitore, ma non basta a capire se un pacchetto verrà ricevuto correttamente. Un ricevitore non riconosce un segnale dalla sua potenza assoluta, ma da quanto emerge dal rumore che lo accompagna. Lo stesso segnale a -90 dBm può arrivare senza errori in un canale pulito e perdersi del tutto vicino a un access point Wi-Fi o a un inverter sotto carico.</p>
 <p>Servono quindi due grandezze: il <strong>rumore</strong> all'ingresso del ricevitore e il <strong>rapporto segnale/rumore minimo</strong> che ogni modulazione richiede per demodulare. Sommandole si ottiene la <strong>sensibilità</strong>, cioè la potenza minima che deve arrivare per ricevere correttamente il 99% dei pacchetti. La differenza tra la potenza ricevuta e la sensibilità è il <strong>margine di link</strong>, il numero su cui si basa tutto l'algoritmo ADR.</p>
 <p>Questa analisi mostra anche perché l'ADR è necessario. Ogni modo più veloce occupa più banda o richiede più SNR, quindi ha bisogno di più potenza in ingresso. Nessun modo è insieme il più veloce e il più robusto: bisogna scegliere di volta in volta in base al margine disponibile.</p>
 <p>Partiamo dal rumore termico, che non si può eliminare e definisce il punto di partenza per calcolare sensibilità e margine. Dipende dalla banda del ricevitore:</p>
 <div class="arithmatex">\[N_{th} = -174 + 10\log_{10} B + NF \quad [\mathrm{dBm}]\]</div>
-<p>dove −174 dBm/Hz è la densità di rumore termico a temperatura ambiente, B è la banda in Hz e NF è la cifra di rumore (Noise Figure), cioè il rumore aggiunto dal ricevitore stesso. Il datasheet non la dichiara, ma si ricava dalla sensibilità: a SF12/203 kHz la sensibilità è −130 dBm e l'SNR richiesto è −20 dB (vedi più avanti), quindi</p>
+<p>dove -174 dBm/Hz è la densità di rumore termico a temperatura ambiente, B è la banda in Hz e NF è la cifra di rumore (Noise Figure), cioè il rumore aggiunto dal ricevitore stesso. Il datasheet non la dichiara, ma si ricava dalla sensibilità: a SF12/203 kHz la sensibilità è -130 dBm e l'SNR richiesto è -20 dB (vedi più avanti), quindi</p>
 <div class="arithmatex">\[NF = S - \mathrm{SNR}_{req} + 174 - 10\log_{10} B = -130 + 20 + 174 - 53{,}1 \approx 11\ \mathrm{dB}\]</div>
 <p>(circa 9 dB in modalità ad alta sensibilità). Da questa relazione segue che, a parità di SNR richiesto, raddoppiare la banda peggiora la sensibilità di circa 3 dB.</p>
 <table>
@@ -5332,44 +5831,44 @@ PL_{FS}(d) = 20\log_{10} d + 20\log_{10} f - 147.55 \overset{f = 2.44 \mathrm{GH
 <tr>
 <td>FLRC 0,3 MHz</td>
 <td>300 kHz</td>
-<td>−119,2 dBm</td>
-<td>−108,2 dBm</td>
+<td>-119,2 dBm</td>
+<td>-108,2 dBm</td>
 </tr>
 <tr>
 <td>LoRa 406 kHz</td>
 <td>406 kHz</td>
-<td>−117,9 dBm</td>
-<td>−106,9 dBm</td>
+<td>-117,9 dBm</td>
+<td>-106,9 dBm</td>
 </tr>
 <tr>
 <td>FLRC 0,6 MHz</td>
 <td>600 kHz</td>
-<td>−116,2 dBm</td>
-<td>−105,2 dBm</td>
+<td>-116,2 dBm</td>
+<td>-105,2 dBm</td>
 </tr>
 <tr>
 <td>LoRa 812 kHz</td>
 <td>812 kHz</td>
-<td>−114,9 dBm</td>
-<td>−103,9 dBm</td>
+<td>-114,9 dBm</td>
+<td>-103,9 dBm</td>
 </tr>
 <tr>
 <td>FLRC 1,2 MHz</td>
 <td>1,2 MHz</td>
-<td>−113,2 dBm</td>
-<td>−102,2 dBm</td>
+<td>-113,2 dBm</td>
+<td>-102,2 dBm</td>
 </tr>
 <tr>
 <td>LoRa 1625 kHz</td>
 <td>1,625 MHz</td>
-<td>−111,9 dBm</td>
-<td>−100,9 dBm</td>
+<td>-111,9 dBm</td>
+<td>-100,9 dBm</td>
 </tr>
 <tr>
 <td>FSK 2,4 MHz</td>
 <td>2,4 MHz</td>
-<td>−110,2 dBm</td>
-<td>−99,2 dBm</td>
+<td>-110,2 dBm</td>
+<td>-99,2 dBm</td>
 </tr>
 </tbody>
 </table>
@@ -5380,8 +5879,10 @@ PL_{FS}(d) = 20\log_{10} d + 20\log_{10} f - 147.55 \overset{f = 2.44 \mathrm{GH
 <li>il <strong>Wi-Fi</strong> delle altre squadre e del paddock, che disturba soprattutto il ricevitore a terra;</li>
 <li>l'<strong>inverter</strong> della vettura, che disturba il ricevitore a bordo.</li>
 </ul>
-<p><strong>Wi-Fi.</strong> Il Wi-Fi occupa la stessa banda a 2,4 GHz, ma a differenza del rumore termico e di quello dell'inverter, non alza il rumore in modo continuo: trasmette a raffiche, e un pacchetto che si sovrappone a una raffica sullo stesso canale viene perso indipendentemente dal margine di link. L'effetto è quindi un aumento del PER, non una riduzione del margine, e per questo non rientra in ΔN. Dipende dagli apparati presenti, dal canale usato e dal traffico, ed è difficile da prevedere: non viene modellato in questa analisi né nel simulatore. Le contromisure sono scegliere un canale lontano dai canali Wi-Fi in uso, sfruttando la scansione con <code>GetRssiInst</code> all'avvio, e misurarne l'effetto reale in pista.</p>
-<p><strong>Inverter.</strong> L'inverter commuta i transistor del ponte trifase a 8 kHz. I fronti di commutazione sono molto ripidi e generano disturbi a banda larga, che arrivano al ricevitore a 2,4 GHz sia per irraggiamento sia attraverso l'alimentazione e la massa della scheda. Quanta parte di questo disturbo cada effettivamente nella banda del ricevitore non è noto finché non si misura, quindi si usa un modello fenomenologico: l'inverter alza il rumore del ricevitore di bordo di una quantità <span class="arithmatex">\(\Delta N_{inv}\)</span>, al massimo <span class="arithmatex">\(\Delta N_{max}\)</span> (ipotesi: 15 dB).</p>
+<p><strong>Wi-Fi.</strong> </p>
+<p>Il Wi-Fi occupa la stessa banda a 2,4 GHz, ma a differenza del rumore termico e di quello dell'inverter, non alza il rumore in modo continuo: trasmette a raffiche, e un pacchetto che si sovrappone a una raffica sullo stesso canale viene perso indipendentemente dal margine di link; l'effetto è quindi un aumento del PER, non una riduzione del margine, e per questo non rientra in ΔN. Dipende dagli apparati presenti, dal canale usato e dal traffico, ed è difficile da prevedere: non viene modellato in questa analisi né nel simulatore. Le contromisure sono scegliere un canale lontano dai canali Wi-Fi in uso, sfruttando la scansione con <code>GetRssiInst</code> all'avvio e misurarne l'effetto reale in pista.</p>
+<p><strong>Inverter.</strong> </p>
+<p>L'inverter commuta i transistor del ponte trifase a 8 kHz. I fronti di commutazione sono molto ripidi e generano disturbi a banda larga, che arrivano al ricevitore a 2,4 GHz sia per irraggiamento sia attraverso l'alimentazione e la massa della scheda. Quanta parte di questo disturbo cada effettivamente nella banda del ricevitore non è noto finché non si misura, quindi si usa un modello fenomenologico: l'inverter alza il rumore del ricevitore di bordo di una quantità <span class="arithmatex">\(\Delta N_{inv}\)</span>, al massimo <span class="arithmatex">\(\Delta N_{max}\)</span> (ipotesi: 15 dB).</p>
 <p>L'aumento non è costante, ma dipende da due fattori:</p>
 <ul>
 <li><strong>il battimento tra i due inverter</strong>: commutano a frequenze leggermente diverse e la differenza  <span class="arithmatex">\(f_{env} \approx 15\)</span> Hz fa sommare i loro disturbi alternativamente in fase e in controfase;</li>
@@ -5413,87 +5914,87 @@ PL_{FS}(d) = 20\log_{10} d + 20\log_{10} f - 147.55 \overset{f = 2.44 \mathrm{GH
 <td>1</td>
 <td>LoRa SF12/406</td>
 <td>406 kHz</td>
-<td>−106,9</td>
-<td>−128</td>
-<td>−21,1 dB</td>
-<td>−20 dB</td>
+<td>-106,9</td>
+<td>-128</td>
+<td>-21,1 dB</td>
+<td>-20 dB</td>
 </tr>
 <tr>
 <td>2</td>
 <td>LoRa SF11/812</td>
 <td>812 kHz</td>
-<td>−103,9</td>
-<td>−123</td>
-<td>−19,1 dB</td>
-<td>−17,5 dB</td>
+<td>-103,9</td>
+<td>-123</td>
+<td>-19,1 dB</td>
+<td>-17,5 dB</td>
 </tr>
 <tr>
 <td>3</td>
 <td>LoRa SF9/812</td>
 <td>812 kHz</td>
-<td>−103,9</td>
-<td>−117</td>
-<td>−13,1 dB</td>
-<td>−12,5 dB</td>
+<td>-103,9</td>
+<td>-117</td>
+<td>-13,1 dB</td>
+<td>-12,5 dB</td>
 </tr>
 <tr>
 <td>4</td>
 <td>LoRa SF7/812</td>
 <td>812 kHz</td>
-<td>−103,9</td>
-<td>−112</td>
-<td>−8,1 dB</td>
-<td>−7,5 dB</td>
+<td>-103,9</td>
+<td>-112</td>
+<td>-8,1 dB</td>
+<td>-7,5 dB</td>
 </tr>
 <tr>
 <td>5</td>
 <td>FLRC 0,325 CR 3/4</td>
 <td>0,3 MHz</td>
-<td>−108,2</td>
-<td>−106</td>
+<td>-108,2</td>
+<td>-106</td>
 <td>+2,2 dB</td>
-<td>—</td>
+<td>-</td>
 </tr>
 <tr>
 <td>6</td>
 <td>FLRC 0,65 CR 3/4</td>
 <td>0,6 MHz</td>
-<td>−105,2</td>
-<td>−103</td>
+<td>-105,2</td>
+<td>-103</td>
 <td>+2,2 dB</td>
-<td>—</td>
+<td>-</td>
 </tr>
 <tr>
 <td>7</td>
 <td>FLRC 1,3 CR 3/4</td>
 <td>1,2 MHz</td>
-<td>−102,2</td>
-<td>−100</td>
+<td>-102,2</td>
+<td>-100</td>
 <td>+2,2 dB</td>
-<td>—</td>
+<td>-</td>
 </tr>
 <tr>
 <td>8</td>
 <td>FLRC 1,3 CR 1</td>
 <td>1,2 MHz</td>
-<td>−102,2</td>
-<td>−96</td>
+<td>-102,2</td>
+<td>-96</td>
 <td>+6,2 dB</td>
-<td>—</td>
+<td>-</td>
 </tr>
 <tr>
 <td>9</td>
 <td>FSK 2,0</td>
 <td>2,4 MHz</td>
-<td>−99,2</td>
-<td>−83</td>
+<td>-99,2</td>
+<td>-83</td>
 <td>+16,2 dB</td>
-<td>—</td>
+<td>-</td>
 </tr>
 </tbody>
 </table>
-<p>Per il LoRa i valori ricavati differiscono da quelli del datasheet di 0,6–1,6 dB. Le sensibilità sono arrotondate al dB e la cifra di rumore non è esattamente costante al variare della banda: ricalcolata modo per modo, sta tra 9,4 e 10,9 dB. Come riferimento si usa quindi la sensibilità del datasheet, e l'SNR ricavato serve solo a confrontare i modi tra loro e a tenere conto del rumore aggiuntivo.</p>
-<p>La tabella mostra il compromesso alla base della scala: il LoRa demodula con segnale anche 21 dB sotto il rumore grazie allo spreading, l'FLRC lavora poco sopra il rumore grazie alla codifica, e l'FSK, senza codifica e con la banda più larga, ha bisogno di un segnale 16 dB sopra il rumore.</p>
+<p>Per il LoRa i valori ricavati differiscono da quelli del datasheet di 0,6-1,6 dB. Le sensibilità sono arrotondate al dB e la cifra di rumore non è esattamente costante al variare della banda: ricalcolata modo per modo, sta tra 9,4 e 10,9 dB. Come riferimento si usa quindi la sensibilità del datasheet, e l'SNR ricavato serve solo a confrontare i modi tra loro e a tenere conto del rumore aggiuntivo.</p>
+<p>La tabella mostra il compromesso alla base della scala: il LoRa demodula con segnale anche 21 dB sotto il rumore grazie allo spreading, l'FLRC lavora poco sopra il rumore grazie alla codifica e l'FSK, senza codifica e con la banda più larga, ha bisogno di un segnale 16 dB sopra il rumore.</p>
 <p>L'SNR richiesto serve anche a misurare il margine in esercizio, in due modi diversi a seconda del modem:</p>
 <ul>
 <li><strong>LoRa</strong>: il ricevitore stima l'SNR di ogni pacchetto (<code>GetPacketStatus</code>), quindi <span class="arithmatex">\(LM = \mathrm{SNR}_{mis} - \mathrm{SNR}_{req}\)</span>. Questa misura include già il rumore aggiuntivo <span class="arithmatex">\(\Delta N\)</span>.</li>
@@ -5511,16 +6012,16 @@ PL_{FS}(d) = 20\log_{10} d + 20\log_{10} f - 147.55 \overset{f = 2.44 \mathrm{GH
 <th>Distanza</th>
 <th>PL spazio libero</th>
 <th><span class="arithmatex">\(P_{rx}\)</span></th>
-<th>LM FLRC 1,3 CR1 (−96 dBm)</th>
-<th>LM LoRa SF7/812 (−112 dBm)</th>
-<th>LM FSK 2,0 (−83 dBm)</th>
+<th>LM FLRC 1,3 CR1 (-96 dBm)</th>
+<th>LM LoRa SF7/812 (-112 dBm)</th>
+<th>LM FSK 2,0 (-83 dBm)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>50 m</td>
 <td>74,2 dB</td>
-<td>−61,2 dBm</td>
+<td>-61,2 dBm</td>
 <td>34,8 dB</td>
 <td>50,8 dB</td>
 <td>21,8 dB</td>
@@ -5528,7 +6029,7 @@ PL_{FS}(d) = 20\log_{10} d + 20\log_{10} f - 147.55 \overset{f = 2.44 \mathrm{GH
 <tr>
 <td>100 m</td>
 <td>80,2 dB</td>
-<td>−67,2 dBm</td>
+<td>-67,2 dBm</td>
 <td>28,8 dB</td>
 <td>44,8 dB</td>
 <td>15,8 dB</td>
@@ -5536,7 +6037,7 @@ PL_{FS}(d) = 20\log_{10} d + 20\log_{10} f - 147.55 \overset{f = 2.44 \mathrm{GH
 <tr>
 <td>200 m</td>
 <td>86,2 dB</td>
-<td>−73,2 dBm</td>
+<td>-73,2 dBm</td>
 <td>22,8 dB</td>
 <td>38,8 dB</td>
 <td>9,8 dB</td>
@@ -5544,7 +6045,7 @@ PL_{FS}(d) = 20\log_{10} d + 20\log_{10} f - 147.55 \overset{f = 2.44 \mathrm{GH
 <tr>
 <td>500 m</td>
 <td>94,2 dB</td>
-<td>−81,2 dBm</td>
+<td>-81,2 dBm</td>
 <td>14,8 dB</td>
 <td>30,8 dB</td>
 <td>1,8 dB</td>
@@ -5552,20 +6053,20 @@ PL_{FS}(d) = 20\log_{10} d + 20\log_{10} f - 147.55 \overset{f = 2.44 \mathrm{GH
 <tr>
 <td>1000 m</td>
 <td>100,2 dB</td>
-<td>−87,2 dBm</td>
+<td>-87,2 dBm</td>
 <td>8,8 dB</td>
 <td>24,8 dB</td>
-<td>−4,2 dB</td>
+<td>-4,2 dB</td>
 </tr>
 </tbody>
 </table>
 <p><em>Ipotesi: EIRP 9 dBm, antenna della ground station 5 dBi, 1 dB di cavo (<span class="arithmatex">\(P_{rx} = 13 - PL\)</span>). Sensibilità del datasheet, senza <span class="arithmatex">\(\Delta N\)</span>, shadowing e fading.</em></p>
 <p>In spazio libero l'FSK scende sotto il margine minimo già oltre i 310 m circa, l'FLRC regge fino a circa 1,4 km e il LoRa SF7 ha margine abbondante a qualsiasi distanza del circuito. I valori sono ottimistici: il rumore aggiuntivo <span class="arithmatex">\(\Delta N\)</span> riduce ogni margine della stessa quantità.</p>
-<p>Le sensibilità del datasheet sono misurate con pacchetti più corti di quelli trasmessi dalla scheda. A parità di SNR un pacchetto più lungo ha più probabilità di contenere un errore, quindi il PER sale. Si stima che servano 1–2 dB di segnale in più, e questa perdita viene compresa nel margine minimo.</p>
+<p>Le sensibilità del datasheet sono misurate con pacchetti più corti di quelli trasmessi dalla scheda. A parità di SNR un pacchetto più lungo ha più probabilità di contenere un errore, quindi il PER sale. Si stima che servano 1-2 dB di segnale in più, e questa perdita viene compresa nel margine minimo.</p>
 <h4 id="packet-error-rate-per">Packet Error Rate (PER)</h4>
 <p>Il margine di link misura la potenza media del segnale, ma non vede le perdite dovute a eventi brevi come il fading veloce o le raffiche del Wi-Fi: in questi casi i pacchetti vengono persi anche con un margine ampio. Per questo l'ADR usa una seconda metrica, il <strong>Packet Error Rate</strong>, calcolato sugli ultimi <span class="arithmatex">\(N\)</span> pacchetti attesi:</p>
 <div class="arithmatex">\[\mathrm{PER} = \frac{N_{persi}}{N_{tot}}\]</div>
-<p>I pacchetti persi si ricavano dal numero di sequenza contenuto nell'header: ogni salto nella numerazione corrisponde a pacchetti non ricevuti. La finestra deve essere abbastanza lunga da non reagire al singolo pacchetto perso: con <span class="arithmatex">\(N = 100\)</span> e una soglia del 5% servono almeno 5 pacchetti persi per superarla.</p>
+<p>I pacchetti persi si ricavano dal numero di sequenza contenuto nell'header: ogni salto nella numerazione corrisponde a pacchetti non ricevuti. La finestra deve essere abbastanza lunga da non reagire al singolo pacchetto perso: con <span class="arithmatex">\(N = 100\)</span> e una soglia del 5% servono almeno 6 pacchetti persi per superarla. Al modo 4, <span class="arithmatex">\(N=50\)</span>.</p>
 <p>La soglia è fissata a <span class="arithmatex">\(\mathrm{PER}_{max} = 5\%\)</span>: è più alta dell'1% con cui il datasheet definisce la sensibilità, perché la telemetria tollera qualche perdita, ed è un valore da verificare durante i test.</p>
 <p>Il PER va letto insieme al margine:</p>
 <table>
@@ -5601,7 +6102,7 @@ PL_{FS}(d) = 20\log_{10} d + 20\log_{10} f - 147.55 \overset{f = 2.44 \mathrm{GH
 <h3 id="cambi-di-modulazione-e-spreading-factor">Cambi di modulazione e spreading factor</h3>
 <p>I cambi che l'ADR deve effettuare non sono mai repentini, ma dei gradini più morbidi che permettano di non portare troppo in basso il margine di link. Per ricavare quale siano questi salti dobbiamo partire dalla modulazione più robusta e basilare: LoRa.
 Partiamo da LoRa perché possiede la maggiore immunità al rumore e permette la ricezione corretta dei pacchetti anche con un SNR fortemente negativo.</p>
-<p>All'interno della modulazione si può agire sulla regolazione dello spreading factor, che indica quanti bit trasporta ogni simbolo: un simbolo con SF bit è formato da <span class="arithmatex">\(2^{SF}\)</span> chip, quindi ogni SF in più raddoppia la durata del simbolo, abbassa la velocità e migliora la sensibilità di circa 2,5–3 dB. Uno spreading factor più basso permette di modulare il messaggio più rapidamente, sbloccando quindi velocità di trasmissione superiori. Normalmente LoRa possiede solo 6 livelli di SF (da SF7 a SF12), ma noi con questo modulo possiamo partire da SF5 o SF6.</p>
+<p>All'interno della modulazione si può agire sulla regolazione dello spreading factor, che indica quanti bit trasporta ogni simbolo: un simbolo con SF bit è formato da <span class="arithmatex">\(2^{SF}\)</span> chip, quindi ogni SF in più raddoppia la durata del simbolo, abbassa la velocità e migliora la sensibilità di circa 2,5-3 dB. Uno spreading factor più basso permette di modulare il messaggio più rapidamente, sbloccando quindi velocità di trasmissione superiori. Normalmente LoRa possiede solo 6 livelli di SF (da SF7 a SF12), ma noi con questo modulo possiamo partire da SF5 o SF6.</p>
 <p><img alt="lora_sf.jpeg" src="../lora_sf.jpeg" /></p>
 <p>La seguente tabella mostra la sensibilità in relazione a larghezza di banda e spreading factor</p>
 <table>
@@ -5873,6 +6374,16 @@ Partiamo da LoRa perché possiede la maggiore immunità al rumore e permette la 
 </table>
 <p>Il coding rate è il parametro che regola il forward error correction, che aggiunge dei bit al messaggio per rafforzarne l'immunità ai disturbi ed essere in grado di ricostruire alcune parti dei messaggi corrotti. Avere il CR a 3/4 vuole effettivamente dire che ogni 3 bit di informazione si inserisce un bit di correzione.</p>
 <p>Nella nostra applicazione è utile per mantenere un bitrate elevato pur mantenendo anche una minima immunità ai disturbi, per questo sono state scelte le modulazioni sopra indicate. Nell’ultimo gradino FLRC il FEC viene disattivato: costa 4 dB di sensibilità, ma a quel gradino si arriva solo con un margine ampio, e in cambio la velocità aumenta del 33%.</p>
+<p><strong>Filtro gaussiano</strong></p>
+<p>Il filtro gaussiano serve a smussare le transizioni di frequenza nelle modulazioni FLRC e GFSK al fine di limitare le emissioni fuori banda e i lobi laterali nelle emissioni dell'antenna. Siccome la sensibilità viene impattata dalle impostazioni del filtro, è utile adoperare l'impostazione di BT che il produttore del chip ha usato per il calcolo nelle tabelle presenti nel datasheet. Il valore in questione risulta essere BT=0,5, che nella pratica è l'impostazione più aggressiva.</p>
+<p>L'impostazione più aggressiva del filtro gaussiano permette principalmente 4 vantaggi:</p>
+<ul>
+<li>Limitando le emissioni fuori banda si resta all'interno della fascia consentita dalle regolamentazioni europee</li>
+<li>Si ha meno sensibilità al Wi-Fi e ai canali vicini</li>
+<li>I calcoli restano coerenti con le sensibilità calcolate da datasheet</li>
+<li>Si emettono meno disturbi verso le comunicazioni dei dispositivi vicini che trasmettono su bande adiacenti o sovrapposte</li>
+</ul>
+<p>Uno degli svantaggi è la possibilità di sovrapposizione tra i bit della trasmissione con il rischio di corrompere i pacchetti, ma con la codifica convoluzionale si riescono a correggere gran parte degli errori.</p>
 <p><strong>FSK</strong></p>
 <p>Nella modulazione FSK pura non esiste il concetto di Forward Error Correction, quindi la resistenza agli errori diminuisce. Questo è il motivo per il quale è stata scelta questa modulazione come gradino più alto della scala, solo nel caso in cui il segnale è straordinariamente pulito e privo di rumore.</p>
 <table>
@@ -5966,7 +6477,7 @@ Partiamo da LoRa perché possiede la maggiore immunità al rumore e permette la 
 </tbody>
 </table>
 <h3 id="scala-dei-modi-lora-flrc-fsk">Scala dei modi (LoRa, FLRC, FSK)</h3>
-<p>I gradini sono stati scelti con due criteri. Il primo è escludere i modi <strong>dominati</strong>, cioè quelli per cui esiste un altro modo con sensibilità uguale o migliore e velocità maggiore: per esempio LoRa SF7/1625 (−106 dBm, 88,9 kb/s) è dominato da FLRC 0,325 CR 3/4 (−106 dBm, 244 kb/s), e FLRC 1,04 CR 3/4 (−100 dBm, 780 kb/s) da FLRC 1,3 CR 3/4 (−100 dBm, 975 kb/s). Il secondo è mantenere tra un gradino e il successivo un salto di sensibilità ΔS di 3–6 dB: abbastanza grande da giustificare il cambio, abbastanza piccolo da non far crollare il margine. L’unica eccezione è il passaggio da FLRC a FSK (13 dB), accettato perché l’FSK si usa solo a breve distanza, entro circa 310 m.</p>
+<p>I gradini sono stati scelti con due criteri. Il primo è escludere i modi <strong>dominati</strong>, cioè quelli per cui esiste un altro modo con sensibilità uguale o migliore e velocità maggiore: per esempio LoRa SF7/1625 (-106 dBm, 88,9 kb/s) è dominato da FLRC 0,325 CR 3/4 (-106 dBm, 244 kb/s), e FLRC 1,04 CR 3/4 (-100 dBm, 780 kb/s) da FLRC 1,3 CR 3/4 (-100 dBm, 975 kb/s). Il secondo è mantenere tra un gradino e il successivo un salto di sensibilità ΔS di 3-6 dB: abbastanza grande da giustificare il cambio, abbastanza piccolo da non far crollare il margine. L’unica eccezione è il passaggio da FLRC a FSK (13 dB), accettato perché l’FSK si usa solo a breve distanza, entro circa 310 m.</p>
 <table>
 <thead>
 <tr>
@@ -5981,63 +6492,63 @@ Partiamo da LoRa perché possiede la maggiore immunità al rumore e permette la 
 <tr>
 <td>1</td>
 <td>LoRa SF12/406</td>
-<td>−128</td>
-<td>—</td>
+<td>-128</td>
+<td>-</td>
 <td>1,19 kb/s (emergenza)</td>
 </tr>
 <tr>
 <td>2</td>
 <td>LoRa SF11/812</td>
-<td>−123</td>
+<td>-123</td>
 <td>5</td>
 <td>4,36 kb/s (emergenza)</td>
 </tr>
 <tr>
 <td>3</td>
 <td>LoRa SF9/812</td>
-<td>−117</td>
+<td>-117</td>
 <td>6</td>
 <td>14,3 kb/s</td>
 </tr>
 <tr>
 <td>4</td>
 <td>LoRa SF7/812</td>
-<td>−112</td>
+<td>-112</td>
 <td>5</td>
 <td>44,4 kb/s</td>
 </tr>
 <tr>
 <td>5</td>
 <td>FLRC 0,325 CR 3/4</td>
-<td>−106</td>
+<td>-106</td>
 <td>6</td>
 <td>244 kb/s</td>
 </tr>
 <tr>
 <td>6</td>
 <td>FLRC 0,65 CR 3/4</td>
-<td>−103</td>
+<td>-103</td>
 <td>3</td>
 <td>488 kb/s</td>
 </tr>
 <tr>
 <td>7</td>
 <td>FLRC 1,3 CR 3/4</td>
-<td>−100</td>
+<td>-100</td>
 <td>3</td>
 <td>975 kb/s</td>
 </tr>
 <tr>
 <td>8</td>
 <td>FLRC 1,3 CR 1</td>
-<td>−96</td>
+<td>-96</td>
 <td>4</td>
 <td>1300 kb/s</td>
 </tr>
 <tr>
 <td>9</td>
 <td>FSK 2,0</td>
-<td>−83</td>
+<td>-83</td>
 <td>13</td>
 <td>2000 kb/s</td>
 </tr>
@@ -6045,14 +6556,14 @@ Partiamo da LoRa perché possiede la maggiore immunità al rumore e permette la 
 </table>
 <p>Il confronto tra LoRa e FLRC è indicativo, perché il datasheet non misura le due sensibilità con lo stesso tipo di pacchetti. Inoltre, a parità di sensibilità, il LoRa resiste meglio ai disturbi a banda stretta: il passaggio dal gradino 4 al 5 va quindi verificato con le misure in pista.</p>
 <h3 id="velocita-reali">Velocità reali</h3>
-<p>Le velocità riportate dal datasheet sono velocità grezze: considerano solo il ritmo con cui vengono trasmessi i bit e non tengono conto di preambolo, header, CRC e, per il LoRa, del coding rate. La velocità con cui arrivano i dati utili è quindi più bassa, e per stimarla bisogna considerare il formato del pacchetto di ogni modo e la dimensione del payload.</p>
+<p>Le velocità riportate dal datasheet sono velocità grezze: considerano solo il ritmo con cui vengono trasmessi i bit e non tengono conto di preambolo, header, CRC e, per il LoRa, del coding rate. La velocità con cui arrivano i dati utili è quindi più bassa e per stimarla bisogna considerare il formato del pacchetto di ogni modo e la dimensione del payload.</p>
 <p>La prima cosa da considerare è la lunghezza massima dei payload, che con l'SX1280 sono di:</p>
 <ul>
 <li>255 byte per il modem LoRa</li>
 <li>da 6 a 127 byte per il modem FLRC (ha bisogno di riempimento per ack o messaggi più piccoli di 6 byte)</li>
 <li>255 byte per il modem GFSK</li>
 </ul>
-<p>Si adotta 127 byte come dimensione massima per tutte le modulazioni: in questo modo lo stesso pacchetto può essere trasmesso su qualsiasi gradino della scala, e un cambio di modo non richiede di dividere i dati in modo diverso.</p>
+<p>Si adotta 127 byte come dimensione massima per tutte le modulazioni: in questo modo lo stesso pacchetto può essere trasmesso su qualsiasi gradino della scala e un cambio di modo non richiede di dividere i dati in modo diverso.</p>
 <p>Ogni modulazione ha il suo tipo di pacchetto con sezioni diverse, per questo motivo è opportuno calcolare il data rate efficace analizzandoli singolarmente.</p>
 <h4 id="pacchetto-lora">Pacchetto LoRa</h4>
 <p>Un pacchetto LoRa può avere l'header esplicito o implicito.</p>
@@ -6063,7 +6574,7 @@ Partiamo da LoRa perché possiede la maggiore immunità al rumore e permette la 
 <li>L'<strong>header</strong>, presente solo in modalità esplicita, contiene la lunghezza del payload, il coding rate e la presenza del CRC, ed è protetto da un proprio CRC. Viene sempre trasmesso con CR 4/8 nei primi 8 simboli dopo il preambolo, da cui il termine 8.</li>
 <li>Il <strong>payload</strong> (da 1 a 255 byte) e il <strong>CRC</strong> opzionale da 16 bit sono codificati con il coding rate scelto.</li>
 </ul>
-<p>Con l'header implicito questi parametri non vengono trasmessi e devono essere già noti a entrambi i lati. Si usa sempre l'header esplicito: telemetria, ACK e comandi dell'ADR hanno lunghezze diverse, e l'header permette al ricevitore di decodificarli senza conoscerle in anticipo. Il costo è di pochi simboli per pacchetto.</p>
+<p>Con l'header implicito questi parametri non vengono trasmessi e devono essere già noti a entrambi i lati. Si usa sempre l'header esplicito: telemetria, ACK e comandi dell'ADR hanno lunghezze diverse e l'header permette al ricevitore di decodificarli senza conoscerle in anticipo. Il costo è di pochi simboli per pacchetto.</p>
 <p>Il tempo in aria di un pacchetto è:</p>
 <div class="arithmatex">\[T_{pkt} = N_{symbol} \cdot \frac{2^{SF}}{BW}\]</div>
 <p>dove <span class="arithmatex">\(N_{symbol}\)</span> dipende dallo spreading factor:</p>
@@ -6087,7 +6598,7 @@ Partiamo da LoRa perché possiede la maggiore immunità al rumore e permette la 
 <p><img alt="FLRC_explicit_header_packet.png" src="../FLRC_explicit_header_packet.png" />
 <img alt="FLRC_implicit_header_packet.png" src="../FLRC_implicit_header_packet.png" /></p>
 <ul>
-<li>L'<strong>AGC preamble</strong> (da 1 a 4 byte) serve al ricevitore per regolare il guadagno; a 1,3 Mb/s può essere ridotto a 1 byte, alle altre velocità ne servono almeno 2.</li>
+<li>Il <strong>preambolo AGC</strong> (da 1 a 4 byte) serve al ricevitore per regolare il guadagno; a 1,3 Mb/s può essere ridotto a 1 byte, alle altre velocità ne servono almeno 2.</li>
 <li>Il <strong>preambolo</strong> da 21 bit serve a recuperare la temporizzazione dei bit.</li>
 <li>La <strong>sync word</strong> da 32 bit (31 configurabili) identifica l'inizio del pacchetto.</li>
 <li>L'<strong>header</strong> da 16 bit, presente solo nel formato a lunghezza variabile, contiene la lunghezza del payload (7 bit) e 9 bit riservati.</li>
@@ -6108,7 +6619,7 @@ Partiamo da LoRa perché possiede la maggiore immunità al rumore e permette la 
 - <span class="arithmatex">\(R_b\)</span> il data rate grezzo della combinazione scelta.</p>
 <p>La velocità effettiva si ricava come per il LoRa:</p>
 <div class="arithmatex">\[R_{eff} = \frac{8\,N_{byte\_payload}}{T_{pkt}}\]</div>
-<p>Nella tabella riassuntiva si usano: AGC preamble di 2 byte, formato a lunghezza variabile, CRC di 2 byte.</p>
+<p>Nella tabella riassuntiva si usano: preambolo AGC di 2 byte, formato a lunghezza variabile, CRC di 2 byte.</p>
 <h4 id="pacchetto-fsk">Pacchetto FSK</h4>
 <p>Anche il pacchetto FSK (GFSK nel datasheet) ha due formati: a lunghezza variabile, con header, e a lunghezza fissa, senza header.</p>
 <p><img alt="FSK_explicit_header_packet.png" src="../FSK_explicit_header_packet.png" />
@@ -6230,7 +6741,7 @@ Partiamo da LoRa perché possiede la maggiore immunità al rumore e permette la 
 <p>L'isteresi rende <strong>asimmetrici</strong> i due versi del cambio:</p>
 <ul>
 <li><strong>si scende subito</strong>, perché restare in un modo senza margine significa perdere pacchetti;</li>
-<li><strong>si sale con cautela</strong>, solo se il margine nel nuovo modo resterà comunque sopra il minimo, e solo dopo che la condizione è durata abbastanza a lungo.</li>
+<li><strong>si sale con cautela</strong>, solo se il margine nel nuovo modo resterà comunque sopra il minimo e solo dopo che la condizione è durata abbastanza a lungo.</li>
 </ul>
 <h4 id="soglie">Soglie</h4>
 <p>Le soglie si esprimono sulla potenza ricevuta, confrontandola con la sensibilità effettiva <span class="arithmatex">\(S_{eff} = S + \Delta N\)</span> di ogni modo.</p>
@@ -6256,69 +6767,1147 @@ Partiamo da LoRa perché possiede la maggiore immunità al rumore e permette la 
 <td>1 → 2</td>
 <td>5 dB</td>
 <td>14 dB</td>
-<td>−114 dBm</td>
+<td>-114 dBm</td>
 </tr>
 <tr>
 <td>2 → 3</td>
 <td>6 dB</td>
 <td>15 dB</td>
-<td>−108 dBm</td>
+<td>-108 dBm</td>
 </tr>
 <tr>
 <td>3 → 4</td>
 <td>5 dB</td>
 <td>14 dB</td>
-<td>−103 dBm</td>
+<td>-103 dBm</td>
 </tr>
 <tr>
 <td>4 → 5</td>
 <td>6 dB</td>
 <td>15 dB</td>
-<td>−97 dBm</td>
+<td>-97 dBm</td>
 </tr>
 <tr>
 <td>5 → 6</td>
 <td>3 dB</td>
 <td>12 dB</td>
-<td>−94 dBm</td>
+<td>-94 dBm</td>
 </tr>
 <tr>
 <td>6 → 7</td>
 <td>3 dB</td>
 <td>12 dB</td>
-<td>−91 dBm</td>
+<td>-91 dBm</td>
 </tr>
 <tr>
 <td>7 → 8</td>
 <td>4 dB</td>
 <td>13 dB</td>
-<td>−87 dBm</td>
+<td>-87 dBm</td>
 </tr>
 <tr>
 <td>8 → 9</td>
 <td>13 dB</td>
 <td>22 dB</td>
-<td>−74 dBm</td>
+<td>-74 dBm</td>
 </tr>
 </tbody>
 </table>
 <p>In ogni modo la discesa avviene invece con margine inferiore a 6 dB.</p>
 <h4 id="tempi">Tempi</h4>
-<p>L'isteresi in dB evita i cambi dovuti a piccole oscillazioni, ma non quelli dovuti a picchi brevi. Si aggiungono quindi due condizioni sul tempo, espresse in secondi e non in numero di pacchetti, perché tra il modo 1 e il modo 9 la durata di un pacchetto varia di più di tre ordini di grandezza:</p>
+<p>L'isteresi in dB evita i cambi dovuti a piccole oscillazioni, ma non quelli dovuti a picchi brevi. Si aggiungono quindi due condizioni sul tempo a partire dal gradino 4 in poi, espresse in secondi e non in numero di pacchetti, perché tra il modo 1 e il modo 9 la durata di un pacchetto varia di più di tre ordini di grandezza:</p>
 <ul>
-<li><strong>tempo di conferma</strong> <span class="arithmatex">\(T_{up}\)</span>: la condizione di salita deve restare vera per almeno <span class="arithmatex">\(T_{up}=2 s\)</span>  prima di cambiare modo;</li>
-<li><strong>tempo di permanenza minimo</strong> <span class="arithmatex">\(T_{dwell}\)</span>: dopo un cambio non si sale di nuovo per almeno <span class="arithmatex">\(T_{dwell}=1s\)</span>, il tempo necessario a riempire di nuovo la finestra del PER. La discesa resta sempre consentita.</li>
+<li><strong>tempo di conferma</strong> <span class="arithmatex">\(T_{up}\)</span>: la condizione di salita deve restare vera per almeno <span class="arithmatex">\(T_{up}=2s\)</span>  prima di cambiare modo;</li>
+<li><strong>tempo di permanenza minimo</strong> <span class="arithmatex">\(T_{dwell}\)</span>: dopo un cambio non si sale di nuovo per almeno <span class="arithmatex">\(T_{dwell}\)</span>, il tempo necessario a riempire di nuovo la finestra del PER. La discesa resta sempre consentita.</li>
 </ul>
 <p>La potenza ricevuta usata nelle soglie è filtrata con una media mobile esponenziale, con costante di tempo dell'ordine di <span class="arithmatex">\(T_{up}\)</span>, così il fading veloce non entra nella decisione.</p>
+<p><span class="arithmatex">\(T_{dwell}\)</span> non è un valore identico per ogni modo ma deve variare: per riempire la finestra del PER alle modulazioni più basse, dove il time-on-air è superiore e la frequenza inferiore, è poco pratico aspettare che tutti i pacchetti necessari arrivino a destinazione.</p>
+<p>Nei primi tre gradini il PER non si usa per decidere: conta solo il margine di link. Si sale dopo <span class="arithmatex">\(K\)</span> pacchetti consecutivi sopra la soglia di salita, con <span class="arithmatex">\(K = 3\)</span> ai gradini 1 e 2 e <span class="arithmatex">\(K = 10\)</span> al gradino 3. Il conteggio riparte da zero dopo ogni cambio e a ogni pacchetto perso o sotto soglia, e sostituisce sia <span class="arithmatex">\(T_{dwell}\)</span> sia <span class="arithmatex">\(T_{up}\)</span>. Dal gradino 4 si usano invece <span class="arithmatex">\(T_{up}\)</span> e <span class="arithmatex">\(T_{dwell}\)</span>:</p>
+<table>
+<thead>
+<tr>
+<th>Gradino</th>
+<th>Pacchetti/s</th>
+<th>Criterio di salita</th>
+<th>Tempo minimo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>0,5</td>
+<td>K = 3, solo margine</td>
+<td>6 s</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1</td>
+<td>K = 3, solo margine</td>
+<td>3 s</td>
+</tr>
+<tr>
+<td>3</td>
+<td>5</td>
+<td>K = 10, solo margine</td>
+<td>2 s</td>
+</tr>
+<tr>
+<td>4</td>
+<td>22</td>
+<td>margine + PER, N = 50</td>
+<td>2,3 s</td>
+</tr>
+<tr>
+<td>5-9</td>
+<td>50</td>
+<td>margine + PER, N = 100</td>
+<td>2 s</td>
+</tr>
+</tbody>
+</table>
 <h4 id="salita-fallita">Salita fallita</h4>
-<p>Se subito dopo una salita il PER supera <span class="arithmatex">\(\mathrm{PER}_{max}\)</span> pur con margine sufficiente, la causa probabile è un disturbo che il margine non vede, per esempio il Wi-Fi o l'inverter. In questo caso si torna al modo precedente e si raddoppia <span class="arithmatex">\(T_{up}\)</span> per quel gradino, fino a un massimo di 30s; il valore torna a quello iniziale dopo una salita riuscita. In questo modo l'ADR smette di riprovare ripetutamente un modo che in quella zona del circuito non funziona.</p>
-<h4 id="modi-di-emergenza">Modi di emergenza</h4>
-<p>Nei modi 1 e 2 un pacchetto dura da 0,25 a più di 1 s, quindi una finestra di 100 pacchetti coprirebbe diversi minuti. In questi modi la decisione si basa solo sul margine, misurato pacchetto per pacchetto, e il PER non viene usato.</p>
-<h3 id="sincronizzazione-e-feedback-loop">Sincronizzazione e Feedback Loop</h3>
-<p>L'algoritmo ADR opera come un sistema di controllo ad anello chiuso. Affinché il microcontrollore a bordo macchina possa svolgere il suo lavoro al meglio ha bisogno di un feedback da parte della ground station, per questo è imperativo costruire una connessione bidirezionale. Questo principalmente per due motivi:</p>
+<p>Se subito dopo una salita il PER supera <span class="arithmatex">\(\mathrm{PER}_{max}\)</span> pur con margine sufficiente, la causa probabile è un disturbo che il margine non vede, per esempio il Wi-Fi o l'inverter. In questo caso si torna al modo precedente e si raddoppia <span class="arithmatex">\(T_{up}\)</span> per quel gradino, fino a un massimo di 30s; il valore torna a quello iniziale dopo una salita riuscita. In questo modo l'ADR smette di riprovare ripetutamente un modo che in quella zona del circuito non funziona. Il fallimento si valuta nel modo di <strong>arrivo</strong>: dal gradino 4 in su con il PER, ai gradini 2 e 3 con 3 pacchetti persi di fila. L'attesa si raddoppia invece nel modo di partenza: <span class="arithmatex">\(K\)</span> per i gradini 1-3, <span class="arithmatex">\(T_{up}\)</span> dal 4 in su, sempre fino a un massimo di 30 s.</p>
+<h2 id="protocollo-radio">Protocollo radio</h2>
+<p>Il protocollo radio traduce in formato di trasmissione le scelte delle sezioni precedenti: contenuto per modo, gestione della banda e ADR.</p>
+<h3 id="architettura">Architettura</h3>
+<p>Prima di definire il formato dei pacchetti è opportuno identificare il percorso che i dati fanno all'interno della rete, partendo dalla ECU e arrivando nei punti designati.</p>
+<p>Il percorso è il seguente: </p>
+<pre class="mermaid"><code>flowchart LR
+  Inverter -- CAN1 --&gt; ECU
+  EMMA -- CAN2 --&gt; ECU
+  ECU -- CAN FD --&gt; TB[Scheda telemetria]
+  TB -- Pacchetti completi, sempre --&gt; SD[(MicroSD)]
+  TB -- Pacchetti del modo in uso --&gt; GS[Ground station] -- USB --&gt; PC</code></pre>
+<p>La ECU raccoglie i dati dalle linee CAN1 e CAN2, li unisce ai propri e li impacchetta nei frame CAN FD, che poi vengono instradati verso la scheda di telemetria.</p>
+<p>Da questo punto la strada si dirama nei due percorsi:</p>
+<ul>
+<li><strong>Salvataggio su scheda</strong>: tutti i frame vengono riuniti nei pacchetti completi e salvati sulla MicroSD alla frequenza originale, 200 Hz e 5 Hz. Il salvataggio non dipende dal modo radio: continua identico anche nei modi di emergenza e quando il collegamento è perso.</li>
+<li><strong>Inoltro alla radio</strong>: i frame vengono raggruppati nei pacchetti radio previsti dal modo in uso e messi in coda per la trasmissione.</li>
+</ul>
+<div class="highlight"><pre><span></span><code>title: Formato dei dati
+MicroSD e radio usano gli stessi pacchetti, con la stessa intestazione: il software di terra li decodifica nello stesso modo. Né la scheda né la ground station ricompongono gli struct `TelemetryPacket_t` e `TelemetryPacket_EMMA_t`: la ground station inoltra al PC i pacchetti ricevuti e la decodifica avviene nel software di terra.
+</code></pre></div>
+<p>Non tutti i dati raggiungono la radio: nei modi più lenti la frequenza di invio è inferiore a quella con cui i frame arrivano dalla ECU. In questo caso ogni pacchetto contiene l'ultimo valore disponibile al momento della trasmissione, e i campioni intermedi restano solo sulla MicroSD.</p>
+<h3 id="formato">Formato</h3>
+<p>Ogni pacchetto inviato in entrambi i versi deve attenersi ad un formato comune per garantire il corretto funzionamento del protocollo. Preambolo e chiusura dipendono dalla modulazione e sono solo gli estremi del pacchetto, quello su cui possiamo operare è il payload.</p>
+<p>Il nostro pacchetto deve essere indipendente dalla modulazione e dal modo utilizzato, per questo è necessario definire in che modo vengono trasmesse le informazioni che ci interessano all'interno del payload. È a tutti gli effetti una forma di incapsulamento.</p>
+<table>
+<thead>
+<tr>
+<th>Parte fisica</th>
+<th>Intestazione</th>
+<th>Dati</th>
+<th>Chiusura</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>preambolo, sync word, header del modem</td>
+<td>7 B</td>
+<td>dipende dal ti</td>
+<td>CRC</td>
+</tr>
+<tr>
+<td>dipende dalla modulazione</td>
+<td>payload ≤ 127  payload ≤ 127 B  B →</td>
+<td>dipende dalla modulazione</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>l'intestazione contiene i metadati del pacchetto</li>
+<li>I dati sono le informazioni utili che devono essere trasmesse</li>
+</ul>
+<h3 id="intestazione-comune">Intestazione comune</h3>
+<p>Ora analizziamo i dati che compongono l'intestazione</p>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Dimensione</th>
+<th>A cosa serve</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tipo</td>
+<td>4 bit</td>
+<td>dice al ricevitore come leggere il payload</td>
+</tr>
+<tr>
+<td>Modo</td>
+<td>4 bit</td>
+<td>modo in uso o successivo (1-9); serve per i log, per il requisito F6 e per accorgersi se le due schede non sono sincronizzate</td>
+</tr>
+<tr>
+<td>Numero di sequenza</td>
+<td>16 bit</td>
+<td>globale, cioè unico per tutti i tipi: un buco nella numerazione è un pacchetto perso, qualunque fosse il tipo. È la base del PER</td>
+</tr>
+<tr>
+<td>Timestamp</td>
+<td>32 bit</td>
+<td>istante del frame più recente contenuto nel pacchetto</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tipo</strong></p>
+<p>Il campo <code>Tipo</code> contiene l'informazione che serve per decodificare il messaggio, ne identifica proprio il tipo, nello specifico:</p>
+<table>
+<thead>
+<tr>
+<th>Valore</th>
+<th>Tipo</th>
+<th>Verso</th>
+<th>Payload</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0x0</code></td>
+<td>riservato</td>
+<td>-</td>
+<td>errore</td>
+</tr>
+<tr>
+<td><code>0x1</code></td>
+<td>Completo A</td>
+<td>bordo → terra</td>
+<td><code>0x100</code> + <code>0x103</code>, 82 B</td>
+</tr>
+<tr>
+<td><code>0x2</code></td>
+<td>Completo B</td>
+<td>bordo → terra</td>
+<td><code>0x101</code> + <code>0x102</code>, 68 B</td>
+</tr>
+<tr>
+<td><code>0x3</code></td>
+<td>EMMA lento 1</td>
+<td>bordo → terra</td>
+<td><code>0x110</code>, 46 B</td>
+</tr>
+<tr>
+<td><code>0x4</code></td>
+<td>EMMA lento 2</td>
+<td>bordo → terra</td>
+<td><code>0x111</code>, 40 B</td>
+</tr>
+<tr>
+<td><code>0x5</code></td>
+<td>Ridotto</td>
+<td>bordo → terra</td>
+<td>emergenza + dati di guida, 54 B</td>
+</tr>
+<tr>
+<td><code>0x6</code></td>
+<td>riservato</td>
+<td>bordo → terra</td>
+<td>per tipi futuri</td>
+</tr>
+<tr>
+<td><code>0x7</code></td>
+<td>Emergenza</td>
+<td>bordo → terra</td>
+<td>stati, errori, temperature critiche, SoC, 28 B</td>
+</tr>
+<tr>
+<td><code>0x8</code></td>
+<td>Stato link</td>
+<td>bordo → terra</td>
+<td>versione, qualità del link a bordo, stato della scheda, 18 B</td>
+</tr>
+<tr>
+<td><code>0x9</code>-<code>0xB</code></td>
+<td>riservati</td>
+<td>bordo → terra</td>
+<td>per tipi futuri</td>
+</tr>
+<tr>
+<td><code>0xC</code></td>
+<td>ACK/ADR</td>
+<td>terra → bordo</td>
+<td>qualità del link a terra e comando di cambio modo, 8 B</td>
+</tr>
+<tr>
+<td><code>0xD</code></td>
+<td>riservato</td>
+<td>terra → bordo</td>
+<td>per tipi futuri (il cambio modo è nell'ACK/ADR)</td>
+</tr>
+<tr>
+<td><code>0xE</code></td>
+<td>Comando servizio</td>
+<td>terra → bordo</td>
+<td>per esempio parametri o limiti di coppia, come gli ID <code>0x050</code>-<code>0x07F</code> del CAN</td>
+</tr>
+<tr>
+<td><code>0xF</code></td>
+<td>riservato</td>
+<td>terra → bordo</td>
+<td>per tipi futuri</td>
+</tr>
+<tr>
+<td>I codici da <code>0x1</code> a <code>0xB</code> sono riservati alle comunicazioni che partono dall'auto e arrivano alla stazione di terra, mentre da <code>0xC</code>a <code>0xF</code>sono quelli che partono da terra e arrivano all'auto.</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Sono stati lasciati dei valori non assegnati in vista di un'estensione futura del potocollo.</p>
+<p><strong>Modo</strong></p>
+<p>Il campo <code>Modo</code> contiene la modulazione utilizzata attualmente per trasmettere il pacchetto o per definire cosa utilizzare dopo il prossimo cambio.</p>
+<table>
+<thead>
+<tr>
+<th>Valore</th>
+<th>Gradino</th>
+<th>Modulazione</th>
+<th>Parametri</th>
+<th>S [dBm]</th>
+<th>Contenuto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0x0</code></td>
+<td>-</td>
+<td>-</td>
+<td>riservato, non valido</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td><code>0x1</code></td>
+<td>1</td>
+<td>LoRa</td>
+<td>SF12, BW 406 kHz, CR 4/5</td>
+<td>-128</td>
+<td>Emergenza</td>
+</tr>
+<tr>
+<td><code>0x2</code></td>
+<td>2</td>
+<td>LoRa</td>
+<td>SF11, BW 812 kHz, CR 4/5</td>
+<td>-123</td>
+<td>Emergenza</td>
+</tr>
+<tr>
+<td><code>0x3</code></td>
+<td>3</td>
+<td>LoRa</td>
+<td>SF9, BW 812 kHz, CR 4/5</td>
+<td>-117</td>
+<td>Ridotto</td>
+</tr>
+<tr>
+<td><code>0x4</code></td>
+<td>4</td>
+<td>LoRa</td>
+<td>SF7, BW 812 kHz, CR 4/5</td>
+<td>-112</td>
+<td>Ridotto + EMMA</td>
+</tr>
+<tr>
+<td><code>0x5</code></td>
+<td>5</td>
+<td>FLRC</td>
+<td>325 kb/s, CR 3/4</td>
+<td>-106</td>
+<td>Completo + EMMA</td>
+</tr>
+<tr>
+<td><code>0x6</code></td>
+<td>6</td>
+<td>FLRC</td>
+<td>650 kb/s, CR 3/4</td>
+<td>-103</td>
+<td>Completo + EMMA</td>
+</tr>
+<tr>
+<td><code>0x7</code></td>
+<td>7</td>
+<td>FLRC</td>
+<td>1300 kb/s, CR 3/4</td>
+<td>-100</td>
+<td>Completo + EMMA</td>
+</tr>
+<tr>
+<td><code>0x8</code></td>
+<td>8</td>
+<td>FLRC</td>
+<td>1300 kb/s, CR 1</td>
+<td>-96</td>
+<td>Completo + EMMA</td>
+</tr>
+<tr>
+<td><code>0x9</code></td>
+<td>9</td>
+<td>FSK</td>
+<td>2 Mb/s</td>
+<td>-83</td>
+<td>Completo + EMMA</td>
+</tr>
+<tr>
+<td><code>0xA</code>-<code>0xF</code></td>
+<td>-</td>
+<td>-</td>
+<td>riservati</td>
+<td>-</td>
+<td>-</td>
+</tr>
+</tbody>
+</table>
+<p>Nel momento di un cambio di modulazione il campo <code>Modo</code> può essere utilizzato come ACK, inviando il modo che verrà utilizzato successivamente fino al cambio effettivo. 
+I valori <code>0xA</code>-<code>0xF</code> restano liberi per modi futuri.</p>
+<p>La tabella mostra chiaramente che i 5 modi più performanti in termini di bitrate portano lo stesso contenuto di pacchetti e frequenze. I modi più veloci permettono una maggiore resistenza alle raffiche di pacchetti che una sorgente esterna come il Wi-Fi può generare, aumentando l'affidabilità complessiva e le prestazioni della rete. Con un occhio di riguardo a sviluppi futuri è anche vantaggioso avere delle opzioni in cui si ha una banda maggiore. Le due motivazioni giustificano pienamente la scelta di mantenere i modi più performanti a discapito della diminuzione della sensibilità.</p>
+<p><strong>Numero di sequenza</strong></p>
+<p>Il numero di sequenza è un valore incrementale che identifica ogni pacchetto. Ogni volta che un pacchetto viene perso si ha un buco all'interno della sequenza. Questo è l'unico modo per riuscire a calcolare efficacemente il Packet Error Rate dei nodi della rete.</p>
+<div class="admonition warning">
+<p class="admonition-title">Overflow del contatore</p>
+<p>Il numero di sequenza è uno <code>uint16_t</code>: ai gradini 5-9 si inviano circa 50 pacchetti al secondo, quindi il contatore riparte da 0 dopo circa 22 minuti. I pacchetti persi si calcolano con la differenza senza segno a 16 bit, <code>(uint16_t)(nuovo - precedente) - 1</code>, che resta corretta anche a cavallo dell'overflow. Lo stesso vale per il numero di sequenza da cui scatta il cambio di modo.</p>
+</div>
+<p><strong>Timestamp</strong></p>
+<p>Il timestamp indica l'istante in cui è arrivato alla scheda l'ultimo frame CAN che compone il pacchetto. È uno <code>uint32_t</code> e contiene i millisecondi trascorsi dall'inizio della sessione, misurati dalla scheda. A terra serve a calcolare l'età di ogni dato (F6) e la latenza (P3, P4). La data completa non ci starebbe: contando i millisecondi dal 1° gennaio 1970, come nella convenzione Unix, 32 bit coprono solo 49,7 giorni.</p>
+<p>La sessione inizia con il primo frame ricevuto dopo l'avvio. In quel momento la scheda legge dall'RTC la data di inizio <span class="arithmatex">\(t_{0}\)</span>, la scrive nell'intestazione del file sulla MicroSD e la comunica a terra con lo Stato link. Per passare ad una data completa è sufficiente fare:</p>
+<div class="arithmatex">\[t=t_{0}+t_{p}\]</div>
+<p>dove <span class="arithmatex">\(t_{p}\)</span> è il timestamp del pacchetto.</p>
+<p>Tutti i tempi sono in millisecondi, compreso quello della centralina: il campo timestamp di <code>0x100</code> contiene <span class="arithmatex">\(t_{ECU}\)</span>, i millisecondi trascorsi dal suo avvio nel momento in cui compone il frame. Si potrebbe usare direttamente <span class="arithmatex">\(t_{ECU}\)</span> come timestamp del pacchetto, ma nasconderebbe i ritardi tra centralina e scheda, che sono proprio uno dei problemi da analizzare insieme a latenza, errori software e protocollo. I due valori restano quindi separati. I due orologi partono in momenti diversi, quindi conta come varia la differenza <span class="arithmatex">\(t_p - t_{ECU}\)</span>. Un aumento improvviso indica un frame arrivato in ritardo. Una variazione lenta e costante è solo la deriva dei due quarzi, nell'ordine di 0,1 s all'ora (dipende dalla precisione dei quarzi). Un salto di <span class="arithmatex">\(t_{ECU}\)</span> maggiore di circa 5 ms tra due frame consecutivi indica invece un frame perso, o un ritardo interno alla centralina.</p>
+<p>I riferimenti di tempo del sistema sono cinque:</p>
+<table>
+<thead>
+<tr>
+<th>Nome</th>
+<th>Origine</th>
+<th>A cosa serve</th>
+<th>Dove arriva</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(t_p\)</span>, millisecondi di sessione</td>
+<td>scheda</td>
+<td>tempo di ogni dato, età e latenza</td>
+<td>MicroSD e terra, in tutti i modi</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(t_{ECU}\)</span>, ms dall'avvio</td>
+<td>centralina</td>
+<td>frame CAN persi sulla MicroSD e ritardi tra centralina e scheda</td>
+<td>MicroSD sempre, terra nei modi 3-9</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(t_0\)</span>, data di inizio sessione</td>
+<td>RTC della scheda</td>
+<td>data completa, abbinamento tra log radio e log SD</td>
+<td>intestazione del file e Stato link</td>
+</tr>
+<tr>
+<td>eco di <span class="arithmatex">\(t_p\)</span></td>
+<td>ground station, negli ACK</td>
+<td>tempo di andata e ritorno</td>
+<td>scheda</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(t_{rx}\)</span>, istante di arrivo</td>
+<td>ground station</td>
+<td>età e latenza</td>
+<td>PC, aggiunto a ogni pacchetto ricevuto</td>
+</tr>
+</tbody>
+</table>
+<p>Se la centralina o la scheda si riavvia, inizia una nuova sessione con un nuovo <span class="arithmatex">\(t_0\)</span> e un nuovo file.</p>
+<h3 id="tipi-di-pacchetto">Tipi di pacchetto</h3>
+<p>La tabella riassume le dimensioni di ogni pacchetto. Il totale comprende i 7 B di intestazione e resta sempre sotto il limite di 127 B.</p>
+<table>
+<thead>
+<tr>
+<th>Valore</th>
+<th>Tipo</th>
+<th>Dati</th>
+<th>Totale</th>
+<th>Modi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0x1</code></td>
+<td>Completo A</td>
+<td>82 B</td>
+<td>89 B</td>
+<td>5-9</td>
+</tr>
+<tr>
+<td><code>0x2</code></td>
+<td>Completo B</td>
+<td>68 B</td>
+<td>75 B</td>
+<td>5-9</td>
+</tr>
+<tr>
+<td><code>0x3</code></td>
+<td>EMMA lento 1</td>
+<td>46 B</td>
+<td>53 B</td>
+<td>4-9</td>
+</tr>
+<tr>
+<td><code>0x4</code></td>
+<td>EMMA lento 2</td>
+<td>40 B</td>
+<td>47 B</td>
+<td>4-9</td>
+</tr>
+<tr>
+<td><code>0x5</code></td>
+<td>Ridotto</td>
+<td>54 B</td>
+<td>61 B</td>
+<td>3-4</td>
+</tr>
+<tr>
+<td><code>0x7</code></td>
+<td>Emergenza</td>
+<td>28 B</td>
+<td>35 B</td>
+<td>1-2</td>
+</tr>
+<tr>
+<td><code>0x8</code></td>
+<td>Stato link</td>
+<td>18 B</td>
+<td>25 B</td>
+<td>tutti</td>
+</tr>
+<tr>
+<td><code>0xC</code></td>
+<td>ACK/ADR</td>
+<td>8 B</td>
+<td>15 B</td>
+<td>tutti</td>
+</tr>
+</tbody>
+</table>
+<p>Nei pacchetti Completo A, Completo B, EMMA lento 1 e 2 i dati sono i byte utili dei frame CAN FD corrispondenti senza padding e nell'ordine indicato dal nome: gli offset sono quelli di <em>Formato dei nuovi messaggi</em> e, nei pacchetti completi, il secondo frame inizia subito dopo i byte utili del primo. Il timestamp di <code>0x100</code> è il tempo della centralina <span class="arithmatex">\(t_{ECU}\)</span> e resta nei dati, distinto dal timestamp dell'intestazione. I valori su più byte sono in little-endian.</p>
+<h4 id="emergenza-0x7">Emergenza - <code>0x7</code></h4>
+<p>Contiene solo ciò che serve a capire se la vettura è in sicurezza.</p>
+<table>
+<thead>
+<tr>
+<th>Offset</th>
+<th>Segnale</th>
+<th>Byte</th>
+<th>Scala</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>ingressi digitali: <code>sdc</code>, <code>ready_to_drive_button</code>, <code>ecu_reset_button</code>, <code>tractive_system_on_button</code></td>
+<td>1</td>
+<td>1 bit ciascuno</td>
+</tr>
+<tr>
+<td>1</td>
+<td><code>left_inverter_fsm</code></td>
+<td>1</td>
+<td>-</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>right_inverter_fsm</code></td>
+<td>1</td>
+<td>-</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>tractive_system_fsm</code></td>
+<td>1</td>
+<td>-</td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>ECU_Mode</code></td>
+<td>1</td>
+<td>-</td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>IMDInsulationValue</code></td>
+<td>2</td>
+<td>1 kΩ</td>
+</tr>
+<tr>
+<td>7</td>
+<td><code>left_coolant_temp</code>, <code>right_coolant_temp</code></td>
+<td>4</td>
+<td>0,1 °C</td>
+</tr>
+<tr>
+<td>11</td>
+<td><code>TempMotor</code> sinistro, destro</td>
+<td>4</td>
+<td>0,1 °C</td>
+</tr>
+<tr>
+<td>15</td>
+<td><code>TempIGBT</code> sinistro, destro</td>
+<td>4</td>
+<td>0,1 °C</td>
+</tr>
+<tr>
+<td>19</td>
+<td><code>ErrorInfo</code> sinistro, destro</td>
+<td>4</td>
+<td></td>
+</tr>
+<tr>
+<td>23</td>
+<td>flag di stato e di errore EMMA (messaggio 257)</td>
+<td>2</td>
+<td>1 bit ciascuno</td>
+</tr>
+<tr>
+<td>25</td>
+<td><code>state_of_charge</code></td>
+<td>1</td>
+<td>1%</td>
+</tr>
+<tr>
+<td>26</td>
+<td>temperatura massima dei moduli, calcolata a bordo</td>
+<td>1</td>
+<td>1 °C</td>
+</tr>
+<tr>
+<td>27</td>
+<td>tensione minima dei moduli, calcolata a bordo</td>
+<td>1</td>
+<td>0,1 V, offset 20 V</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Totale</strong></td>
+<td><strong>28</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>La temperatura massima e la tensione minima sono calcolate dalla scheda a partire dai frame <code>0x110</code> e <code>0x111</code>. Trasmettere tutte le temperature dei moduli richiederebbe 56 B, il doppio dell'intero pacchetto.</p>
+<h4 id="ridotto-0x5">Ridotto - <code>0x5</code></h4>
+<p>I primi 28 B sono identici al pacchetto di emergenza, con gli stessi offset; seguono i dati di guida.</p>
+<table>
+<thead>
+<tr>
+<th>Offset</th>
+<th>Segnale</th>
+<th>Byte</th>
+<th>Scala</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>contenuto del pacchetto di emergenza</td>
+<td>28</td>
+<td>-</td>
+</tr>
+<tr>
+<td>28</td>
+<td>velocità ruota posteriore sinistra, destra</td>
+<td>4</td>
+<td>0,01 m/s</td>
+</tr>
+<tr>
+<td>32</td>
+<td><code>accelerator_mapped</code></td>
+<td>2</td>
+<td>0,001</td>
+</tr>
+<tr>
+<td>34</td>
+<td><code>brake1</code>, <code>brake2</code></td>
+<td>4</td>
+<td>grezzo</td>
+</tr>
+<tr>
+<td>38</td>
+<td><code>steer</code></td>
+<td>2</td>
+<td>0,1°</td>
+</tr>
+<tr>
+<td>40</td>
+<td><code>total_torque_request</code></td>
+<td>2</td>
+<td>0,01 Nm</td>
+</tr>
+<tr>
+<td>42</td>
+<td><code>DCBusVoltage</code> sinistro, destro</td>
+<td>4</td>
+<td>1 V</td>
+</tr>
+<tr>
+<td>46</td>
+<td>tensione del pacco EMMA</td>
+<td>2</td>
+<td>0,1 V</td>
+</tr>
+<tr>
+<td>48</td>
+<td>corrente del pacco EMMA</td>
+<td>2</td>
+<td>0,1 A</td>
+</tr>
+<tr>
+<td>50</td>
+<td>tempo della centralina <span class="arithmatex">\(t_{ECU}\)</span></td>
+<td>4</td>
+<td>1 ms</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Totale</strong></td>
+<td><strong>54</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Si trasmettono le velocità delle ruote posteriori, che derivano dagli inverter.</p>
+<div class="highlight"><pre><span></span><code>title: Campi non trasmessi
+Nei modi 1-4 molti segnali non vengono trasmessi via radio, o lo sono più di rado; sulla MicroSD ci sono comunque tutti. La ground station mantiene l'ultimo valore ricevuto e ne segnala l'età (F6): non deve mai sostituirlo con zero, che sembrerebbe una misura valida.
+</code></pre></div>
+<h4 id="ackadr-0xc">ACK/ADR - <code>0xC</code></h4>
+<p>Lo invia la ground station. Riporta la qualità del link misurata a terra e, quando serve, il comando di cambio modo.</p>
+<table>
+<thead>
+<tr>
+<th>Offset</th>
+<th>Campo</th>
+<th>Byte</th>
+<th>Scala</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>ultimo numero di sequenza ricevuto</td>
+<td>2</td>
+<td>-</td>
+</tr>
+<tr>
+<td>2</td>
+<td>margine di link misurato a terra</td>
+<td>1</td>
+<td>0,5 dB, con segno</td>
+</tr>
+<tr>
+<td>3</td>
+<td>PER misurato a terra</td>
+<td>1</td>
+<td>0,5%</td>
+</tr>
+<tr>
+<td>4</td>
+<td>RSSI a terra</td>
+<td>1</td>
+<td>-0,5 dBm</td>
+</tr>
+<tr>
+<td>5</td>
+<td>SNR nei modi LoRa, <span class="arithmatex">\(\Delta N\)</span> nei modi FLRC e FSK</td>
+<td>1</td>
+<td>0,25 dB con segno / 0,5 dB</td>
+</tr>
+<tr>
+<td>6</td>
+<td>nuovo modo (4 bit) e flag (4 bit)</td>
+<td>1</td>
+<td>modo 0 = nessun cambio</td>
+</tr>
+<tr>
+<td>7</td>
+<td>pacchetti che mancano al cambio di modo</td>
+<td>1</td>
+<td>contati dall'ultimo numero di sequenza ricevuto</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Totale</strong></td>
+<td><strong>8</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Il comando di cambio modo non ha un pacchetto dedicato: viene ripetuto in ogni ACK fino al cambio, così la perdita di un ACK non lo cancella. Il numero di sequenza da cui cambiare si ottiene sommando il primo e l'ultimo campo; con un byte si può annunciare il cambio fino a 255 pacchetti prima. Il primo dei 4 flag richiede l'invio immediato di uno Stato link, gli altri sono riservati.</p>
+<p>La dimensione è scelta in base al modo 1: con 15 B totali l'ACK dura 396 ms, con un byte in più ne durerebbe 446.</p>
+<p>Nel campo timestamp dell'intestazione la ground station rimanda il <span class="arithmatex">\(t_p\)</span> dell'ultimo pacchetto ricevuto, e invia l'ACK subito dopo averlo ricevuto. La scheda confronta questa eco con il proprio orologio e ottiene il tempo di andata e ritorno, senza dover sincronizzare i due orologi.</p>
+<h4 id="stato-link-0x8">Stato link - <code>0x8</code></h4>
+<p>Lo invia la scheda a bordo. Riporta ciò che la ground station non può misurare: la qualità del link nel verso terra → bordo, disturbato dall'inverter, e lo stato della scheda.</p>
+<table>
+<thead>
+<tr>
+<th>Offset</th>
+<th>Campo</th>
+<th>Byte</th>
+<th>Scala</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>versione del protocollo</td>
+<td>1</td>
+<td>-</td>
+</tr>
+<tr>
+<td>1</td>
+<td>margine di link misurato a bordo sugli ACK</td>
+<td>1</td>
+<td>0,5 dB, con segno</td>
+</tr>
+<tr>
+<td>2</td>
+<td>RSSI a bordo</td>
+<td>1</td>
+<td>-0,5 dBm</td>
+</tr>
+<tr>
+<td>3</td>
+<td><span class="arithmatex">\(\Delta N\)</span> a bordo</td>
+<td>1</td>
+<td>0,5 dB</td>
+</tr>
+<tr>
+<td>4</td>
+<td>PER degli ACK</td>
+<td>1</td>
+<td>0,5%</td>
+</tr>
+<tr>
+<td>5</td>
+<td>modo precedente (4 bit) e causa dell'ultimo cambio (4 bit): comando, fallback, salita fallita, riavvio</td>
+<td>1</td>
+<td>-</td>
+</tr>
+<tr>
+<td>6</td>
+<td>numero di fallback</td>
+<td>1</td>
+<td>-</td>
+</tr>
+<tr>
+<td>7</td>
+<td>stato della scheda: SD presente, SD in scrittura, CAN attivo, RTC valido</td>
+<td>1</td>
+<td>1 bit ciascuno</td>
+</tr>
+<tr>
+<td>8</td>
+<td>spazio libero sulla SD</td>
+<td>1</td>
+<td>1%</td>
+</tr>
+<tr>
+<td>9</td>
+<td>frame CAN persi</td>
+<td>2</td>
+<td>-</td>
+</tr>
+<tr>
+<td>11</td>
+<td>pacchetti radio scartati</td>
+<td>1</td>
+<td>-</td>
+</tr>
+<tr>
+<td>12</td>
+<td>data di inizio sessione <span class="arithmatex">\(t_0\)</span></td>
+<td>4</td>
+<td>1 s, Unix</td>
+</tr>
+<tr>
+<td>16</td>
+<td>tempo di andata e ritorno</td>
+<td>2</td>
+<td>1 ms</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Totale</strong></td>
+<td><strong>18</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Dal tempo di andata e ritorno, togliendo il tempo in aria dell'ACK, la ground station ricava la latenza tra l'arrivo del frame CAN e la ricezione a terra. Un <span class="arithmatex">\(t_0\)</span> diverso dal precedente indica che la scheda ha iniziato una nuova sessione.</p>
+<p>Viene inviato periodicamente, con la frequenza indicata in <em>Contenuto e frequenze per modo</em>, e subito dopo ogni cambio di modo, fallback o riavvio. Con questi dati la ground station decide in base al peggiore dei due versi:</p>
+<div class="arithmatex">\[LM_{link} = \min\left(LM_{terra},\ LM_{bordo}\right)\]</div>
+<h4 id="comando-servizio-0xe">Comando servizio - <code>0xE</code></h4>
+<p>Non è previsto nella prima versione. Poiché può modificare parametri della vettura, come i limiti di coppia, richiede prima di definire conferma, autenticazione e plausibilità.</p>
+<h3 id="contenuto-e-frequenze-per-modo">Contenuto e frequenze per modo</h3>
+<p>L'occupazione del canale è la somma dei tempi in aria di tutti i pacchetti inviati in un secondo:</p>
+<div class="arithmatex">\[O = \sum_i f_i \cdot T_{pkt,i} + f_{ACK} \cdot T_{ACK} + f_{SL} \cdot T_{SL}\]</div>
+<p>dove <span class="arithmatex">\(SL\)</span> indica il pacchetto contenente lo stato del link.</p>
+<p>I tempi in aria si calcolano con le formule e i parametri di <em>Velocità reali</em>, sulle dimensioni totali dei pacchetti:</p>
+<table>
+<thead>
+<tr>
+<th>Modo</th>
+<th>Pacchetto dati</th>
+<th>Totale</th>
+<th>Tempo in aria</th>
+<th>ACK/ADR (15 B)</th>
+<th>Stato link (25 B)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Emergenza</td>
+<td>35 B</td>
+<td>597 ms</td>
+<td>396 ms</td>
+<td>497 ms</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Emergenza</td>
+<td>35 B</td>
+<td>162 ms</td>
+<td>112 ms</td>
+<td>137 ms</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Ridotto</td>
+<td>61 B</td>
+<td>59,4 ms</td>
+<td>27,9 ms</td>
+<td>34,2 ms</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Ridotto</td>
+<td>61 B</td>
+<td>18,0 ms</td>
+<td>7,8 ms</td>
+<td>10,1 ms</td>
+</tr>
+<tr>
+<td>4</td>
+<td>EMMA lento 1 / 2</td>
+<td>53 / 47 B</td>
+<td>16,4 / 14,9 ms</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Completo A / B</td>
+<td>89 / 75 B</td>
+<td>3,27 / 2,82 ms</td>
+<td>0,85 ms</td>
+<td>1,17 ms</td>
+</tr>
+<tr>
+<td>5</td>
+<td>EMMA lento 1 / 2</td>
+<td>53 / 47 B</td>
+<td>2,09 / 1,90 ms</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Modo</th>
+<th>Contenuto</th>
+<th>Pacchetti/s</th>
+<th>Dati</th>
+<th>ACK</th>
+<th>Occupazione ACK</th>
+<th>Stato link ogni</th>
+<th>Occupazione Stato link</th>
+<th>Totale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Emergenza a 0,5 Hz</td>
+<td>0,5</td>
+<td>29,9%</td>
+<td>0,5/s</td>
+<td>19,8%</td>
+<td>20 s</td>
+<td>2,5%</td>
+<td><strong>52,1%</strong></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Emergenza a 1 Hz</td>
+<td>1</td>
+<td>16,2%</td>
+<td>1/s</td>
+<td>11,2%</td>
+<td>10 s</td>
+<td>1,4%</td>
+<td><strong>28,7%</strong></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Ridotto a 5 Hz</td>
+<td>5</td>
+<td>29,7%</td>
+<td>1/s</td>
+<td>2,8%</td>
+<td>5 s</td>
+<td>0,7%</td>
+<td><strong>33,2%</strong></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Ridotto a 20 Hz + EMMA a 1 Hz</td>
+<td>22</td>
+<td>39,1%</td>
+<td>5/s</td>
+<td>3,9%</td>
+<td>1 s</td>
+<td>1,0%</td>
+<td><strong>44,0%</strong></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Completo A e B a 20 Hz + EMMA a 5 Hz</td>
+<td>50</td>
+<td>14,2%</td>
+<td>5/s</td>
+<td>0,4%</td>
+<td>1 s</td>
+<td>0,1%</td>
+<td><strong>14,7%</strong></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Completo A e B a 20 Hz + EMMA a 5 Hz</td>
+<td>50</td>
+<td>7,1%</td>
+<td>5/s</td>
+<td>0,2%</td>
+<td>1 s</td>
+<td>0,1%</td>
+<td><strong>7,4%</strong></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Completo A e B a 20 Hz + EMMA a 5 Hz</td>
+<td>50</td>
+<td>3,5%</td>
+<td>5/s</td>
+<td>0,1%</td>
+<td>1 s</td>
+<td>&lt; 0,1%</td>
+<td><strong>3,7%</strong></td>
+</tr>
+<tr>
+<td>8</td>
+<td>Completo A e B a 20 Hz + EMMA a 5 Hz</td>
+<td>50</td>
+<td>2,7%</td>
+<td>5/s</td>
+<td>0,1%</td>
+<td>1 s</td>
+<td>&lt; 0,1%</td>
+<td><strong>2,8%</strong></td>
+</tr>
+<tr>
+<td>9</td>
+<td>Completo A e B a 20 Hz + EMMA a 5 Hz</td>
+<td>50</td>
+<td>1,7%</td>
+<td>5/s</td>
+<td>&lt; 0,1%</td>
+<td>1 s</td>
+<td>&lt; 0,1%</td>
+<td><strong>1,8%</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>I pacchetti/s non comprendono gli Stato link. Sono esclusi i tempi di commutazione TX/RX. I totali sono calcolati prima dell'arrotondamento.</em></p>
+<ul>
+<li><strong>Modo 1</strong>: è il più carico, perché un solo pacchetto dura circa 0,6 s. A 1 Hz l'occupazione arriverebbe a circa il 100%, quindi 0,5 Hz è la frequenza massima ragionevole.</li>
+<li><strong>Modo 3</strong>: a 5 Hz resta margine per le ritrasmissioni e i comandi. Salendo a 8 Hz l'occupazione arriverebbe al 51%.</li>
+<li><strong>Modo 4</strong>: i pacchetti EMMA completi a 1 Hz occupano solo il 3% del canale, quindi non serve una versione ridotta.</li>
+<li><strong>Modi 5-9</strong>: il contenuto è lo stesso; i modi più veloci riducono il tempo in aria e quindi la probabilità di sovrapporsi a una raffica Wi-Fi.</li>
+</ul>
+<h3 id="salvataggio-sulla-microsd">Salvataggio sulla MicroSD</h3>
+<p>Sulla MicroSD si salvano sempre i pacchetti Completo A e B a 200 Hz ed EMMA lento 1 e 2 a 5 Hz, qualunque sia il modo radio in uso. Il cambio di modo riduce solo quello che si trasmette: in emergenza o con il collegamento perso il file sulla MicroSD è l'unica copia completa dei dati, quindi la scrittura ha la precedenza sulla radio.</p>
+<p>Oltre ai dati della vettura si salvano i pacchetti di servizio, che permettono di analizzare il collegamento insieme ai dati della vettura.</p>
+<p>Ogni sessione ha un proprio file, che inizia con un'intestazione di 16 B:</p>
+<table>
+<thead>
+<tr>
+<th>Offset</th>
+<th>Campo</th>
+<th>Byte</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>identificatore del tipo di file</td>
+<td>4</td>
+</tr>
+<tr>
+<td>4</td>
+<td>versione del formato</td>
+<td>1</td>
+</tr>
+<tr>
+<td>5</td>
+<td>riservati</td>
+<td>3</td>
+</tr>
+<tr>
+<td>8</td>
+<td>data di inizio sessione <span class="arithmatex">\(t_0\)</span>, in secondi Unix</td>
+<td>4</td>
+</tr>
+<tr>
+<td>12</td>
+<td>versione del firmware</td>
+<td>4</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Totale</strong></td>
+<td><strong>16</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Seguono i pacchetti, ognuno racchiuso tra 2 B di sincronizzazione e 2 B di CRC16: la radio aggiunge da sola questi campi, un file no. Se una scrittura si interrompe, il software di terra riparte dal pacchetto valido successivo.</p>
+<p>L'intestazione dei pacchetti è la stessa della radio, con queste differenze:</p>
+<ul>
+<li>il <strong>timestamp</strong> è sempre il tempo di sessione della scheda per tutti i pacchetti: negli ACK, che via radio portano l'eco di <span class="arithmatex">\(t_p\)</span>, la scheda la sostituisce con l'istante di ricezione prima di salvarli. Il tempo di andata e ritorno ricavato dall'eco resta nello Stato link;</li>
+<li>il <strong>numero di sequenza</strong> è un contatore separato, usato solo per il file. Solo gli ACK mantengono quello della ground station, che mostra quali sono andati persi;</li>
+<li>il campo <strong>modo</strong> riporta il modo radio in uso in quel momento.</li>
+</ul>
+<p>Tutto il file ha quindi un solo asse dei tempi.</p>
+<p>Il flusso totale dei dati è:</p>
+<div class="arithmatex">\[(93 + 79) \cdot 200 + (57 + 51) \cdot 5 + 19 \cdot 5 + 29 \cdot 1 = 35.064\ \mathrm{B/s} \approx 35\ \mathrm{kB/s}\]</div>
+<p>cioè circa 126 MB per ogni ora di registrazione. Gli ultimi due termini sono gli ACK (al massimo 5 al secondo) e lo stato del link (1 Hz), che insieme pesano meno dello 0,4% sulla dimensione totale dei dati.</p>
+<h3 id="cambio-modo-e-sincronizzazione">Cambio modo e sincronizzazione</h3>
+<p>L'algoritmo ADR opera come un sistema di controllo ad anello chiuso. Affinché l'algoritmo possa lavorare correttamente è necessario costruire una connessione bidirezionale. Questo principalmente per due motivi:</p>
 <ul>
 <li>
-<p><strong>Metriche della comunicazione</strong>: la scheda a bordo non è in grado di rilevare le metriche riguardanti i pacchetti che invia, quindi è compito della ground station rilevare lo stato del link e permettere all'algoritmo di operare seguendo le specifiche. Senza questo feedback, non sarebbe possibile calcolare il margine di link all'interno della vettura.</p>
+<p><strong>Metriche della comunicazione</strong>: la scheda a bordo non è in grado di rilevare le metriche riguardanti i pacchetti che invia, quindi è compito della ground station rilevare lo stato del link e prendere le decisioni sul cambio di modo.</p>
 </li>
 <li>
 <p><strong>Parametri di trasmissione e modulazione</strong>: il chip Semtech SX1280 riesce a stabilire il link solo se i parametri fisici (Modulazione, Bandwidth, Spreading Factor e Coding Rate) sono identici sia in ricezione che in trasmissione. Qualsiasi transizione della macchina a stati deve essere coordinata tra le due schede in modo deterministico.</p>
@@ -6329,27 +7918,32 @@ Partiamo da LoRa perché possiede la maggiore immunità al rumore e permette la 
 <p>Potrebbe capitare che, a causa di errori imprevisti o situazioni straordinarie, la connessione tra le due schede si interrompa e che si perda la sincronizzazione della macchina a stati. Per evitare una disconnessione permanente si può utilizzare un set di impostazioni di base da utilizzare.
 Naturalmente si utilizza questo metodo anche all'accensione della scheda.</p>
 </details>
+<h3 id="scelta-della-frequenza-di-trasmissione">Scelta della frequenza di trasmissione</h3>
+<p>La scelta della frequenza di trasmissione deve essere effettuata prima di iniziare la </p>
+<h3 id="compatibilita-e-versioni">Compatibilità e versioni</h3>
+<pre><code>il paragrafo sulla retrocompatibilità + il file di versioni come sviluppo futuro
+</code></pre>
 <h2 id="bibliografia">Bibliografia</h2>
 <p><strong>Norme e regolamenti</strong></p>
 <p>[1] ETSI EN 300 328 V2.2.2 (2019-07), <em>Wideband transmission systems; Data transmission equipment operating in the 2,4 GHz band; Harmonised Standard for access to radio spectrum</em>.</p>
 <p>[2] CEPT ECC, <em>ERC Recommendation 70-03 relating to the use of Short Range Devices (SRD)</em>, Annex 1, versione in vigore; ETSI EN 300 220-2, <em>Short Range Devices (SRD) operating in the frequency range 25 MHz to 1 000 MHz; Part 2</em>.</p>
 <p><strong>Componenti</strong></p>
-<p>[3] Semtech, <em>SX1280/SX1281 – Long Range, Low Power, 2.4 GHz Transceiver with Ranging Capability</em>, Datasheet, Rev. —.</p>
-<p>[4] Chengdu Ebyte Electronic Technology, <em>E28-2G4M27SX User Manual</em>, Rev. —.</p>
-<p>[5] ISO 11898-1:2015, <em>Road vehicles — Controller area network (CAN) — Part 1: Data link layer and physical signalling</em>.</p>
-<p>[6] Texas Instruments, <em>TCAN4550-Q1 Automotive Control Area Network Flexible Data Rate (CAN FD) Controller with Integrated Transceiver</em>, Datasheet, Rev. —.</p>
-<p>[7] Espressif Systems, <em>ESP32-S3-WROOM-1 / ESP32-S3-WROOM-1U Datasheet</em>, Rev. —.</p>
-<p>[8] Espressif Systems, <em>ESP32-S3 Technical Reference Manual</em>, Rev. —.</p>
-<p>[9] Analog Devices, <em>ADP3339 – High Accuracy, 1.5 A, Low Dropout Linear Regulator</em>, Datasheet, Rev. —.</p>
+<p>[3] Semtech, <em>SX1280/SX1281 - Long Range, Low Power, 2.4 GHz Transceiver with Ranging Capability</em>, Datasheet, Rev. -.</p>
+<p>[4] Chengdu Ebyte Electronic Technology, <em>E28-2G4M27SX User Manual</em>, Rev. -.</p>
+<p>[5] ISO 11898-1:2015, <em>Road vehicles - Controller area network (CAN) - Part 1: Data link layer and physical signalling</em>.</p>
+<p>[6] Texas Instruments, <em>TCAN4550-Q1 Automotive Control Area Network Flexible Data Rate (CAN FD) Controller with Integrated Transceiver</em>, Datasheet, Rev. -.</p>
+<p>[7] Espressif Systems, <em>ESP32-S3-WROOM-1 / ESP32-S3-WROOM-1U Datasheet</em>, Rev. -.</p>
+<p>[8] Espressif Systems, <em>ESP32-S3 Technical Reference Manual</em>, Rev. -.</p>
+<p>[9] Analog Devices, <em>ADP3339 - High Accuracy, 1.5 A, Low Dropout Linear Regulator</em>, Datasheet, Rev. -.</p>
 <p><strong>Normativa europea</strong></p>
-<p>[10] Direttiva 2014/53/UE del Parlamento europeo e del Consiglio, del 16 aprile 2014, concernente l'armonizzazione delle legislazioni degli Stati membri relative alla messa a disposizione sul mercato di apparecchiature radio (RED), GU L 153 del 22.5.2014, pp. 62–106.</p>
+<p>[10] Direttiva 2014/53/UE del Parlamento europeo e del Consiglio, del 16 aprile 2014, concernente l'armonizzazione delle legislazioni degli Stati membri relative alla messa a disposizione sul mercato di apparecchiature radio (RED), GU L 153 del 22.5.2014, pp. 62-106.</p>
 <p><strong>Teoria e modelli di canale</strong></p>
-<p>[11] C. E. Shannon, "A Mathematical Theory of Communication", <em>Bell System Technical Journal</em>, vol. 27, pp. 379–423 e 623–656, 1948.</p>
+<p>[11] C. E. Shannon, "A Mathematical Theory of Communication", <em>Bell System Technical Journal</em>, vol. 27, pp. 379-423 e 623-656, 1948.</p>
 <p>[12] 3GPP TR 38.901 V17.0.0 (2022-03), <em>Study on channel model for frequencies from 0.5 to 100 GHz</em>.</p>
-<p>[13] M. Gudmundson, "Correlation model for shadow fading in mobile radio systems", <em>Electronics Letters</em>, vol. 27, n. 23, pp. 2145–2146, 1991.</p>
+<p>[13] M. Gudmundson, "Correlation model for shadow fading in mobile radio systems", <em>Electronics Letters</em>, vol. 27, n. 23, pp. 2145-2146, 1991.</p>
 <p>[14] T. S. Rappaport, <em>Wireless Communications: Principles and Practice</em>, 2ª ed., Prentice Hall, 2002.</p>
-<hr />
-<p><em>Nota: la stesura di alcune parti del testo e la verifica dei calcoli sono state svolte con l'aiuto di un assistente AI (Claude, Anthropic). Tutti i valori e le affermazioni tecniche sono stati controllati sulle fonti primarie sopra elencate.</em></p>
+<p>[15] F. Rayal, "How Much WiFi Is Out There?", 9 ottobre 2012, su dati WiGLE (<em>Wireless Geographic Logging Engine</em>). Disponibile: <a href="https://frankrayal.com/2012/10/09/how-much-wifi-is-out-there/">https://frankrayal.com/2012/10/09/how-much-wifi-is-out-there/</a>.</p>
+<p>(A. Mishra, E. Rozner, S. Banerjee, W. Arbaugh, <em>"Exploiting Partially Overlapping Channels in Wireless Networks: Turning a Peril into an Advantage"</em>, in <em>Proceedings of the 5th ACM SIGCOMM Conference on Internet Measurement (IMC)</em>, 2005, pp. 311-316. <em>(È il paper di riferimento che dimostra analiticamente e sperimentalmente la degradazione da canali sovrapposti e il perché della pianificazione 1-6-11)</em>)</p>
 
 
 
